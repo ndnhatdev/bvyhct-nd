@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "asset-shortlists.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "selectionCriteria", "sections"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "selectionCriteria": { "type": "array" },
+    "sections": {
+      "type": "object",
+      "properties": {
+        "hero": { "$ref": "#/$defs/candidateArray" },
+        "about": { "$ref": "#/$defs/candidateArray" },
+        "news": { "$ref": "#/$defs/candidateArray" },
+        "contact": { "$ref": "#/$defs/candidateArray" }
+      }
+    }
+  },
+  "$defs": {
+    "candidateArray": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["slug", "title", "legacyUrl", "featuredMediaId", "featuredMedia", "rationale", "reviewStatus"],
+        "properties": {
+          "slug": { "type": "string" },
+          "title": { "type": "string" },
+          "legacyUrl": { "type": "string" },
+          "featuredMediaId": { "type": ["integer", "null"] },
+          "featuredMedia": { "type": ["object", "null"] },
+          "rationale": { "type": "string" },
+          "reviewStatus": { "type": "string" }
+        }
+      }
+    }
+  }
+}

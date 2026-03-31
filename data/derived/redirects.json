@@ -1,0 +1,1706 @@
+{
+  "$schema": "./schemas/redirects.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "count": 283,
+  "items": [
+    {
+      "from": "/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/",
+      "to": "/thu-vien-anh/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/%f0%9f%8e%89-chuc-mung-thanh-cong-dai-hoi-chi-bo-benh-vien-y-hoc-co-truyen-lan-thu-xxx-nhiem-ky-2025-2030-%f0%9f%8e%89/",
+      "to": "/thu-vien-anh/%f0%9f%8e%89-chuc-mung-thanh-cong-dai-hoi-chi-bo-benh-vien-y-hoc-co-truyen-lan-thu-xxx-nhiem-ky-2025-2030-%f0%9f%8e%89",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/4327-2/",
+      "to": "/hoat-dong-doan-the/4327-2",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/__trashed/",
+      "to": "/tin-tuc/__trashed",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ban-cong-bo-co-kham-chua-benh-chua-benh-dap-ung-yeu-cau-la-co-so-thuc-hanh-trong-dao-tao-khoi-nghanh-suc-khoe-co-phu-luc-dinh-kem/",
+      "to": "/tin-tuc/ban-cong-bo-co-kham-chua-benh-chua-benh-dap-ung-yeu-cau-la-co-so-thuc-hanh-trong-dao-tao-khoi-nghanh-suc-khoe-co-phu-luc-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ban-tin-thong-tin-thuoc-so-01-nam-2024/",
+      "to": "/thong-tin-thuoc/ban-tin-thong-tin-thuoc-so-01-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/ban-tin-thong-tin-thuoc-so-02-nam-2024/",
+      "to": "/thong-tin-thuoc/ban-tin-thong-tin-thuoc-so-02-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/ban-tin-thong-tin-thuoc-so-03-nam-2024/",
+      "to": "/thong-tin-thuoc/ban-tin-thong-tin-thuoc-so-03-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/bang-chao-gia-cong-trinh-nha-de-xe-cuu-thuong-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/bang-chao-gia-cong-trinh-nha-de-xe-cuu-thuong-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/bang-chao-gia-cong-trinh-vach-kinh-ban-quay-thu-vien-phi-tang-1-khu-nha-5-tang-benh-vien-yhct/",
+      "to": "/dau-thau-mua-sam/bang-chao-gia-cong-trinh-vach-kinh-ban-quay-thu-vien-phi-tang-1-khu-nha-5-tang-benh-vien-yhct",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/bao-gia-thue-dich-vu-nhac-dan-dao-dien-cac-trang-phuc-bieu-dien-loa-dai-am-thanh-anh-sang-may-phat-dien-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/bao-gia-thue-dich-vu-nhac-dan-dao-dien-cac-trang-phuc-bieu-dien-loa-dai-am-thanh-anh-sang-may-phat-dien-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/be%cc%a3nh-vie%cc%a3n-cong-khai-du-toan-ngan-sach-nha-nuoc-nam-2020/",
+      "to": "/cong-khai/be%cc%a3nh-vie%cc%a3n-cong-khai-du-toan-ngan-sach-nha-nuoc-nam-2020",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/be%cc%a3nh-vie%cc%a3n-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-nam-2020/",
+      "to": "/cong-khai/be%cc%a3nh-vie%cc%a3n-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-nam-2020",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-cong-khai-mua-hoa-chat-2021/",
+      "to": "/cong-khai/benh-vien-cong-khai-mua-hoa-chat-2021",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-cong-khai-tinh-hinh-xu-dung-tai-san-cong-nam-2020/",
+      "to": "/cong-khai/benh-vien-cong-khai-tinh-hinh-xu-dung-tai-san-cong-nam-2020",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-y-hoc-co-truyen-tinh-nam-dinh-to-chuc-thanh-cong-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet/",
+      "to": "/hoat-dong-doan-the/benh-vien-y-hoc-co-truyen-tinh-nam-dinh-to-chuc-thanh-cong-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-cong-khai-bao-tri-he-thong-xu-ly-nuoc-thai-nam-2020-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-cong-khai-bao-tri-he-thong-xu-ly-nuoc-thai-nam-2020-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-cong-khai-lam-hang-rao-khu-cach-ly-y-te-va-sua-khu-ve-sinh-tang-1-2-nha-ba-tang-nam-2020-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-cong-khai-lam-hang-rao-khu-cach-ly-y-te-va-sua-khu-ve-sinh-tang-1-2-nha-ba-tang-nam-2020-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-nam-dinh-cung-cap-thong-tin-nguoi-phat-ngon-va-cung-cap-thong-tin-cho-bao-chi/",
+      "to": "/dau-thau-mua-sam/benh-vien-yhct-nam-dinh-cung-cap-thong-tin-nguoi-phat-ngon-va-cung-cap-thong-tin-cho-bao-chi",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-samgiao-thue-tai-san-cong-nam-2019-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-samgiao-thue-tai-san-cong-nam-2019-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-samgiao-thue-tai-san-cong-nam-2020-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-samgiao-thue-tai-san-cong-nam-2020-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-quan-ly-su-dung-xe-o-to-va-tai-san-co-dinh-khac-nam-2019-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-quan-ly-su-dung-xe-o-to-va-tai-san-co-dinh-khac-nam-2019-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-thuc-hien-du-toan-ngan-sach-nam-2019-file-dinh-kem/",
+      "to": "/cong-khai/benh-vien-yhct-thong-bao-cong-khai-tinh-hinh-thuc-hien-du-toan-ngan-sach-nam-2019-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-tinh-nam-dinh-dang-co-nhu-cau-thue-don-vi-tu-van-tham-dinh-gia-duoc-lieu-de-co-co-so-xem-xet-lua-chon/",
+      "to": "/dau-thau-mua-sam/benh-vien-yhct-tinh-nam-dinh-dang-co-nhu-cau-thue-don-vi-tu-van-tham-dinh-gia-duoc-lieu-de-co-co-so-xem-xet-lua-chon",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/benh-vien-yhct-va-phcn-binh-dinh-kiem-tra-cong-tac-benh-vien-nam-2019/",
+      "to": "/tin-tuc/benh-vien-yhct-va-phcn-binh-dinh-kiem-tra-cong-tac-benh-vien-nam-2019",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/bien-ban-niem-yet-cong-khai-tinh-hinh-dau-tu-xay-dungmua-sam-ban-giao-thue-tai-san-cong-nam-2022/",
+      "to": "/cong-khai/bien-ban-niem-yet-cong-khai-tinh-hinh-dau-tu-xay-dungmua-sam-ban-giao-thue-tai-san-cong-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/bien-ban-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2023/",
+      "to": "/cong-khai/bien-ban-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/blog/",
+      "to": "/tin-tuc",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/cai-tao-do-be-tong-san-phia-truoc-khoa-phcn-sua-chua-lo-say-thuoc-nam-khoa-duoc-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/cai-tao-do-be-tong-san-phia-truoc-khoa-phcn-sua-chua-lo-say-thuoc-nam-khoa-duoc-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/canh-bao-benh-lien-cau-lon-nguy-hiem-khong-chu-quan/",
+      "to": "/tin-tuc/canh-bao-benh-lien-cau-lon-nguy-hiem-khong-chu-quan",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/category/co-cau-to-chuc/",
+      "to": "/gioi-thieu/co-cau-to-chuc",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/category/gioi-thieu/",
+      "to": "/gioi-thieu",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/category/hinh-anh/",
+      "to": "/thu-vien-anh",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/category/hoat-dong/",
+      "to": "/hoat-dong-doan-the",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/category/thong-tin-thuoc/",
+      "to": "/thong-tin-thuoc",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/category/tin-tuc/",
+      "to": "/tin-tuc",
+      "statusCode": 301,
+      "reason": "legacy-category-route-normalization"
+    },
+    {
+      "from": "/chao-mung-ngay-quoc-te-dieu-duong-12-5/",
+      "to": "/hoat-dong-doan-the/chao-mung-ngay-quoc-te-dieu-duong-12-5",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/chu-dong-phong-chong-benh-chikungunya-bo-y-te-ra-thong-bao-khan/",
+      "to": "/thong-bao/chu-dong-phong-chong-benh-chikungunya-bo-y-te-ra-thong-bao-khan",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/chu-dong-ung-pho-bao-wipha-bao-dam-an-toan-cho-nguoi-benh/",
+      "to": "/thu-vien-anh/chu-dong-ung-pho-bao-wipha-bao-dam-an-toan-cho-nguoi-benh",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/co-cau-to-chuc-cua-benh-vien/",
+      "to": "/gioi-thieu/co-cau-to-chuc",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2022/",
+      "to": "/cong-khai/cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-xam-giao-thue-tai-san-cong-2023/",
+      "to": "/cong-khai/cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-xam-giao-thue-tai-san-cong-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-khai-mua-sam-dau-tu-xay-dung-va-su-dung-ngan-sach-nha-nuoc-nam-2021/",
+      "to": "/cong-khai/cong-khai-mua-sam-dau-tu-xay-dung-va-su-dung-ngan-sach-nha-nuoc-nam-2021",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-khai-so-lieu-du-toan-nsnn-nam-2026/",
+      "to": "/cong-khai/cong-khai-so-lieu-du-toan-nsnn-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2021-2/",
+      "to": "/cong-khai/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2021-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2021/",
+      "to": "/cong-khai/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2021",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023/",
+      "to": "/cong-khai/cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/cong-van-canh-bao-thuoc-gia-2/",
+      "to": "/thong-tin-thuoc/cong-van-canh-bao-thuoc-gia-2",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-canh-bao-thuoc-gia-3/",
+      "to": "/thong-tin-thuoc/cong-van-canh-bao-thuoc-gia-3",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-canh-bao-thuoc-gia-4/",
+      "to": "/thong-tin-thuoc/cong-van-canh-bao-thuoc-gia-4",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-canh-bao-thuoc-gia/",
+      "to": "/thong-tin-thuoc/cong-van-canh-bao-thuoc-gia",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thong-bao-thu-hoi-thuoc-vi-pham-muc-do-3/",
+      "to": "/thong-tin-thuoc/cong-van-thong-bao-thu-hoi-thuoc-vi-pham-muc-do-3",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thong-bao-thuoc-gia-2/",
+      "to": "/thong-tin-thuoc/cong-van-thong-bao-thuoc-gia-2",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thong-bao-thuoc-gia-3/",
+      "to": "/thong-tin-thuoc/cong-van-thong-bao-thuoc-gia-3",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thong-bao-thuoc-gia/",
+      "to": "/thong-tin-thuoc/cong-van-thong-bao-thuoc-gia",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-2/",
+      "to": "/thong-tin-thuoc/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-2",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-3/",
+      "to": "/thong-tin-thuoc/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-3",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-4/",
+      "to": "/thong-tin-thuoc/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2-4",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2/",
+      "to": "/thong-tin-thuoc/cong-van-thu-hoi-thuoc-vi-pham-muc-do-2",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/cong-van-thu-hoi-thuoc-vi-pham-muc-do-3/",
+      "to": "/thong-tin-thuoc/cong-van-thu-hoi-thuoc-vi-pham-muc-do-3",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/danh-muc-thuoc-nhin-giong-nhau-doc-giong-nhau/",
+      "to": "/thong-tin-thuoc/danh-muc-thuoc-nhin-giong-nhau-doc-giong-nhau",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/file-truyen-thong-ve-ung-dung-bluezone/",
+      "to": "/tin-tuc/file-truyen-thong-ve-ung-dung-bluezone",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/gap-mat-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024/",
+      "to": "/hoat-dong-doan-the/gap-mat-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/giai-bong-da-nam-nu-chao-mung-60-nam-ngay-thanh-lap-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/thu-vien-anh/giai-bong-da-nam-nu-chao-mung-60-nam-ngay-thanh-lap-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/hinh-anh-hoat-dong-cua-benh-vien/",
+      "to": "/thu-vien-anh/hinh-anh-hoat-dong-cua-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/hoat-dong-cua-cac-to-chuc-dang-doan-the/",
+      "to": "/hoat-dong-doan-the/hoat-dong-cua-cac-to-chuc-dang-doan-the",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/hoi-nghi-cong-bo-quyet-dinh-bo-nhiem-giam-doc-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/thong-bao/hoi-nghi-cong-bo-quyet-dinh-bo-nhiem-giam-doc-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/hoi-thi-tay-nghe-bac-si-duoc-si-gioi-va-ung-xu-thong-minh-theo-mo-hinh-aidet-duc-tai-hoi-tu-phuc-vu-benh-nhan/",
+      "to": "/hoat-dong-doan-the/hoi-thi-tay-nghe-bac-si-duoc-si-gioi-va-ung-xu-thong-minh-theo-mo-hinh-aidet-duc-tai-hoi-tu-phuc-vu-benh-nhan",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/huong-dan-cai-dat-va-su-dung-phan-mem-bluezone-truc-tuyen/",
+      "to": "/tin-tuc/huong-dan-cai-dat-va-su-dung-phan-mem-bluezone-truc-tuyen",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ket-qua-ky-hop-thu-9-quoc-hoi-khoa-xv/",
+      "to": "/tin-tuc/ket-qua-ky-hop-thu-9-quoc-hoi-khoa-xv",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ket-qua-phan-tich-nuoc-thai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/tin-tuc/ket-qua-phan-tich-nuoc-thai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ket-qua-phan-tich-nuoc-thai-quy-ii-2024-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/tin-tuc/ket-qua-phan-tich-nuoc-thai-quy-ii-2024-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ket-qua-phan-tich-nuoc-thai-quy-iv-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/tin-tuc/ket-qua-phan-tich-nuoc-thai-quy-iv-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ki-niem-60-nam-ngay-quoc-te-dieu-duong-12-5-1965-12-5-2025/",
+      "to": "/thu-vien-anh/ki-niem-60-nam-ngay-quoc-te-dieu-duong-12-5-1965-12-5-2025",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/kinh-gui-cac-don-vi-co-chuc-nang-tham-dinh-gia-duoc-lieu-2/",
+      "to": "/dau-thau-mua-sam/kinh-gui-cac-don-vi-co-chuc-nang-tham-dinh-gia-duoc-lieu-2",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/kinh-gui-cac-don-vi-co-chuc-nang-tham-dinh-gia-duoc-lieu/",
+      "to": "/dau-thau-mua-sam/kinh-gui-cac-don-vi-co-chuc-nang-tham-dinh-gia-duoc-lieu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ky-niem-60-nam-ngay-quoc-te-dieu-duong-12-5-1965-12-5-2025/",
+      "to": "/thu-vien-anh/ky-niem-60-nam-ngay-quoc-te-dieu-duong-12-5-1965-12-5-2025",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/ky-niem-78-nam-ngay-thuong-binh-liet-si-27-7-1947-27-7-2025/",
+      "to": "/thu-vien-anh/ky-niem-78-nam-ngay-thuong-binh-liet-si-27-7-1947-27-7-2025",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/ky-niem-80-nam-ngay-truyen-thong-cong-an-nhan-dan-viet-nam-19-8-1945-19-8-2025/",
+      "to": "/tin-tuc/ky-niem-80-nam-ngay-truyen-thong-cong-an-nhan-dan-viet-nam-19-8-1945-19-8-2025",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ky-niem-cach-mang-thang-tam-khoi-day-khat-vong-xay-dung-dat-nuoc-phon-vinh-hanh-phuc/",
+      "to": "/tin-tuc/ky-niem-cach-mang-thang-tam-khoi-day-khat-vong-xay-dung-dat-nuoc-phon-vinh-hanh-phuc",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/lich-su-hinh-thanh-va-phat-trien/",
+      "to": "/gioi-thieu/lich-su-hinh-thanh-va-phat-trien",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/lien-he/",
+      "to": "/lien-he",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/loi-gioi-thieu/",
+      "to": "/gioi-thieu/loi-gioi-thieu",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/ma-danh-muc-dung-chung-dich-vu-ky-thuat-dang-thuc-hien-tai-benh-vien/",
+      "to": "/tin-tuc/ma-danh-muc-dung-chung-dich-vu-ky-thuat-dang-thuc-hien-tai-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/moi-chao-gia-mua-trang-thiet-bi-y-te-benh-vien-yhct-nam-dinh-file-dinh-kem/",
+      "to": "/dau-thau-mua-sam/moi-chao-gia-mua-trang-thiet-bi-y-te-benh-vien-yhct-nam-dinh-file-dinh-kem",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/moi-thau-cung-cap-lap-dat-he-thong-dieu-hoa-phuc-vu-cong-tac-chuyen-mon-tai-benh-vien/",
+      "to": "/dau-thau-mua-sam/moi-thau-cung-cap-lap-dat-he-thong-dieu-hoa-phuc-vu-cong-tac-chuyen-mon-tai-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/moi-thau-cung-cap-lap-dat-he-thong-noi-hoi-dot-dien-phuc-vu-cong-tac-chuyen-mon-tai-benh-vien/",
+      "to": "/dau-thau-mua-sam/moi-thau-cung-cap-lap-dat-he-thong-noi-hoi-dot-dien-phuc-vu-cong-tac-chuyen-mon-tai-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/moi-thau-xay-bon-hoa-phia-truoc-khoa-dinh-duong-khoa-phcn/",
+      "to": "/dau-thau-mua-sam/moi-thau-xay-bon-hoa-phia-truoc-khoa-dinh-duong-khoa-phcn",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/moi-thau-xay-dung-sua-chua-nha-khoa-duoc/",
+      "to": "/dau-thau-mua-sam/moi-thau-xay-dung-sua-chua-nha-khoa-duoc",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-2/",
+      "to": "/dau-thau-mua-sam/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-2",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-3/",
+      "to": "/dau-thau-mua-sam/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-3",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-4/",
+      "to": "/dau-thau-mua-sam/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-4",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-5/",
+      "to": "/dau-thau-mua-sam/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh-5",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-gang-tay-y-te-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/mua-gang-tay-y-te-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/mua-kim-cham-cuu-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/nang-cap-lap-dat-he-thong-may-loc-nuoc-cho-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/nang-cap-lap-dat-he-thong-may-loc-nuoc-cho-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ngay-05-04-2021-chi-bo-benh-vien-yhct-da-to-chuc-le-ket-nap-dang-vien-moi/",
+      "to": "/tin-tuc/ngay-05-04-2021-chi-bo-benh-vien-yhct-da-to-chuc-le-ket-nap-dang-vien-moi",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ngay-11-05-2021-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-truong-pho-khoa-phong-cho-cac-dong-chi/",
+      "to": "/thong-bao/ngay-11-05-2021-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-truong-pho-khoa-phong-cho-cac-dong-chi",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/ngay-14-07-2020-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-truong-khoa-va-pho-khoa-cho-cac-dong-chi/",
+      "to": "/thong-bao/ngay-14-07-2020-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-truong-khoa-va-pho-khoa-cho-cac-dong-chi",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/ngay-15-10-2019-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-voi-cac-vi-tri-pho-truong-khoa-va-dieu-duong-truong-khoa/",
+      "to": "/thong-bao/ngay-15-10-2019-giam-doc-truong-thi-thu-hong-doc-va-trao-quyet-dinh-bo-nhiem-voi-cac-vi-tri-pho-truong-khoa-va-dieu-duong-truong-khoa",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/ngay-20-11-2022-benh-vien-phoi-hop-voi-phong-canh-sat-pccc-cong-an-tinh-to-chuc-lop-huan-luyen-nghiep-vu-phong-chay-chua-chay-cho-can-bo-y-bac-sy/",
+      "to": "/tin-tuc/ngay-20-11-2022-benh-vien-phoi-hop-voi-phong-canh-sat-pccc-cong-an-tinh-to-chuc-lop-huan-luyen-nghiep-vu-phong-chay-chua-chay-cho-can-bo-y-bac-sy",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ngay-30-thang-3-nam-2021-tai-benh-vien-yhct-tinh-nam-dinh-da-dien-ra-lop-khai-giang-lop-cki-chuyen-nganh-y-hoc-co-truyen-he-tap-chung-theo-theo-chung-chi-khoa-hoc-2020-2021-ve-du-le-khai-giang-co-c/",
+      "to": "/tin-tuc/ngay-30-thang-3-nam-2021-tai-benh-vien-yhct-tinh-nam-dinh-da-dien-ra-lop-khai-giang-lop-cki-chuyen-nganh-y-hoc-co-truyen-he-tap-chung-theo-theo-chung-chi-khoa-hoc-2020-2021-ve-du-le-khai-giang-co-c",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/nhan-dip-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024-dong-chi-tran-le-doai-tuv-pho-chu-tich-tinh-dong-chi-tran-trung-kien-giam-doc-so-y-te-da-den-chuc-mung-can-bo-vien-chuc/",
+      "to": "/tin-tuc/nhan-dip-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024-dong-chi-tran-le-doai-tuv-pho-chu-tich-tinh-dong-chi-tran-trung-kien-giam-doc-so-y-te-da-den-chuc-mung-can-bo-vien-chuc",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/nhiet-liet-chao-mung-benh-vien-y-duoc-co-truyen-tinh-hung-yen-den-tham-quan-cong-tac-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/hoat-dong-doan-the/nhiet-liet-chao-mung-benh-vien-y-duoc-co-truyen-tinh-hung-yen-den-tham-quan-cong-tac-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/nhung-phan-thuong-cao-quy/",
+      "to": "/gioi-thieu/nhung-phan-thuong-cao-quy",
+      "statusCode": 301,
+      "reason": "legacy-page-route-normalization"
+    },
+    {
+      "from": "/quy-che-chi-tieu-noi-bo-nam-2023/",
+      "to": "/tin-tuc/quy-che-chi-tieu-noi-bo-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/quyet-dinh-ve-viec-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-nam-2021/",
+      "to": "/cong-khai/quyet-dinh-ve-viec-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-nam-2021",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dungmua-sam-ban-giao-thue-tai-san-cong-nam-2022/",
+      "to": "/cong-khai/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dungmua-sam-ban-giao-thue-tai-san-cong-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-tru-so-lam-viec-co-so-hoat-dong-su-nghiep-nam-2022/",
+      "to": "/cong-khai/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-tru-so-lam-viec-co-so-hoat-dong-su-nghiep-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-xe-o-to-va-tai-san-co-dinh-khac-nam-2022/",
+      "to": "/cong-khai/quyet-dinh-ve-viec-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-xe-o-to-va-tai-san-co-dinh-khac-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/thao-go-niem-yet-cong-khai-bo-sung-du-toan-nsnn-nam-2023/",
+      "to": "/cong-khai/thao-go-niem-yet-cong-khai-bo-sung-du-toan-nsnn-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/thong-bao-ket-qua-lua-chon-to-chuc-dau-gia-tai-san-so-06-tb-bvyhct/",
+      "to": "/thong-bao/thong-bao-ket-qua-lua-chon-to-chuc-dau-gia-tai-san-so-06-tb-bvyhct",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/thong-bao-thu-hoi-thuoc-khong-dat-chat-luong/",
+      "to": "/thong-tin-thuoc/thong-bao-thu-hoi-thuoc-khong-dat-chat-luong",
+      "statusCode": 301,
+      "reason": "legacy-DrugSafetyPost-route-normalization"
+    },
+    {
+      "from": "/thong-bao-tuyen-dung-vien-chuc-vao-lam-viec-tai-cac-don-vi-su-nghiep-cong-lap-truc-thuoc-so-y-te-tinh-nam-dinh-dot-2-nam-2023/",
+      "to": "/thong-bao/thong-bao-tuyen-dung-vien-chuc-vao-lam-viec-tai-cac-don-vi-su-nghiep-cong-lap-truc-thuoc-so-y-te-tinh-nam-dinh-dot-2-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/thong-bao-ve-viec-lua-chon-to-chuc-dau-gia-cho-thue-cang-tin-benh-vien/",
+      "to": "/dau-thau-mua-sam/thong-bao-ve-viec-lua-chon-to-chuc-dau-gia-cho-thue-cang-tin-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-cam-on-ngan-hang-vietinbank/",
+      "to": "/thu-vien-anh/thu-cam-on-ngan-hang-vietinbank",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/thu-moi-bao-gia-ve-viec-bao-gia-chi-phi-tu-van-lap-bao-cao-kinh-te-ky-thuat-de-trien-khai-benh-an-dien-tu/",
+      "to": "/dau-thau-mua-sam/thu-moi-bao-gia-ve-viec-bao-gia-chi-phi-tu-van-lap-bao-cao-kinh-te-ky-thuat-de-trien-khai-benh-an-dien-tu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-chao-gia-v-v-chao-gia-thiet-ke-in-bang-bien-va-lap-dat-he-thong-den-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/thu-moi-chao-gia-v-v-chao-gia-thiet-ke-in-bang-bien-va-lap-dat-he-thong-den-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-cung-cap-vat-tu-y-te-phuc-vu-cong-tac-chuyen-mon-kham-chua-benh/",
+      "to": "/dau-thau-mua-sam/thu-moi-cung-cap-vat-tu-y-te-phuc-vu-cong-tac-chuyen-mon-kham-chua-benh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-kinh-gui-cac-cong-ty-don-vi-cac-nha-thau-ve-viec-bao-gia-cai-tao-sua-chua-lan-can-tang-2-nha-dieu-tri-a1-va-tang-2-nha-dieu-tri-a3-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/thu-moi-kinh-gui-cac-cong-ty-don-vi-cac-nha-thau-ve-viec-bao-gia-cai-tao-sua-chua-lan-can-tang-2-nha-dieu-tri-a1-va-tang-2-nha-dieu-tri-a3-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-tham-gia-goi-thau-bao-tri-he-thong-xu-ly-nuoc-thai-y-te/",
+      "to": "/dau-thau-mua-sam/thu-moi-tham-gia-goi-thau-bao-tri-he-thong-xu-ly-nuoc-thai-y-te",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-thau-goi-thau-nang-cap-phan-mem-quan-ly-benh-vien-cho-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/thu-moi-thau-goi-thau-nang-cap-phan-mem-quan-ly-benh-vien-cho-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-thau-moi-nha-thau-tham-du-chi-dinh-thau-rut-gon-goi-thau-nang-cap-phan-mem-quan-ly-benh-vien-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/thu-moi-thau-moi-nha-thau-tham-du-chi-dinh-thau-rut-gon-goi-thau-nang-cap-phan-mem-quan-ly-benh-vien-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/thu-moi-tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam-he-thong-o-xy-mua-may-phat-dien-3-pha-cong-suat-250-kva/",
+      "to": "/cong-khai/thu-moi-tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam-he-thong-o-xy-mua-may-phat-dien-3-pha-cong-suat-250-kva",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/thu-moi-tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam/",
+      "to": "/cong-khai/thu-moi-tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/to-chuc-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/hoat-dong-doan-the/to-chuc-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ActivityPost-route-normalization"
+    },
+    {
+      "from": "/to-chuc-thuc-hien-tich-hop-so-suc-khoe-dien-tu-tren-vneid-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh%c2%b7/",
+      "to": "/thu-vien-anh/to-chuc-thuc-hien-tich-hop-so-suc-khoe-dien-tu-tren-vneid-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh%c2%b7",
+      "statusCode": 301,
+      "reason": "legacy-Gallery-route-normalization"
+    },
+    {
+      "from": "/tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam-he-thong-o-xy-mua-may-phat-dien-3-pha-cong-suat-250-kva-lan-3/",
+      "to": "/cong-khai/tu-van-thiet-ke-lap-du-toan-he-thong-khi-y-te-trung-tam-he-thong-o-xy-mua-may-phat-dien-3-pha-cong-suat-250-kva-lan-3",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-ban-cong-cu-dung-cu-la-phe-lieu-vat-tu-vat-lieu-thu-hoi-tu-pha-do-cong-cu-dung-cu-thanh-ly-cua-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ban-cong-cu-dung-cu-la-phe-lieu-vat-tu-vat-lieu-thu-hoi-tu-pha-do-cong-cu-dung-cu-thanh-ly-cua-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ban-hanh-huong-dan-chuan-doan-dieu-tri-benh-bach-hau/",
+      "to": "/thong-bao/v-v-ban-hanh-huong-dan-chuan-doan-dieu-tri-benh-bach-hau",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/v-v-ban-tai-san-la-phe-lieu-vat-tu-vat-lieu-thu-hoi-tu-pha-do-tai-san-cong-thanh-ly-cua-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ban-tai-san-la-phe-lieu-vat-tu-vat-lieu-thu-hoi-tu-pha-do-tai-san-cong-thanh-ly-cua-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-2/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-2",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-bao-tri-he-thong-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-bien-quang-cao-cua-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-bien-quang-cao-cua-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-binh-chua-chay-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-binh-chua-chay-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-cai-tao-sua-chua-lan-can-tang-2-khu-nha-dinh-duong-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-cai-tao-sua-chua-lan-can-tang-2-khu-nha-dinh-duong-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-chi-phi-thau-tu-van/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-chi-phi-thau-tu-van",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-chi-phi-tu-van-tham-dinh-gia-phuc-vu-trien-khai-benh-an-dien-tu/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-chi-phi-tu-van-tham-dinh-gia-phuc-vu-trien-khai-benh-an-dien-tu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-dich-vu-phun-thuoc-muoi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-dich-vu-phun-thuoc-muoi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-dich-vu-phun-thuoc-muoi-cho-benh-vien-yhct-nam-dinh-2/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-dich-vu-phun-thuoc-muoi-cho-benh-vien-yhct-nam-dinh-2",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-dich-vu-tu-van-lap-bao-cao-de-xuat-xin-cap-giay-phep-moi-truong-cho-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-dich-vu-tu-van-lap-bao-cao-de-xuat-xin-cap-giay-phep-moi-truong-cho-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-dieu-hoa-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-dieu-hoa-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-duoc-lieu-phuc-vu-cong-tac-dieu-tri-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-duoc-lieu-phuc-vu-cong-tac-dieu-tri-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-giuong-go-ke-dung-tap-chi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-giuong-go-ke-dung-tap-chi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-lam-moi-lan-che-phoi-do-khu-nha-giat-cua-benh-vien-yhct/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-lam-moi-lan-che-phoi-do-khu-nha-giat-cua-benh-vien-yhct",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-may-dong-phuc-cho-nhan-vien-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-nam-2025/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-may-dong-phuc-cho-nhan-vien-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-men-xu-ly-be-phot-bot-thong-cong-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-2/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-men-xu-ly-be-phot-bot-thong-cong-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh-2",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-men-xu-ly-be-phot-bot-thong-cong-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-men-xu-ly-be-phot-bot-thong-cong-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-mua-sam-ban-lam-viec-van-phong/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-mua-sam-ban-lam-viec-van-phong",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-mua-sam-vat-tu-van-phong-pham-6-thang-cuoi-nam-2025-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-mua-sam-vat-tu-van-phong-pham-6-thang-cuoi-nam-2025-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-phi-bao-hiem-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-phi-bao-hiem-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-phu-kien-trang-thiet-bi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-phu-kien-trang-thiet-bi-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-quan-trac-moi-truong-nam-2025-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-quan-trac-moi-truong-nam-2025-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-sua-chua-bao-tri-bao-duong-he-thong-camera-an-ninh-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-sua-chua-bao-tri-bao-duong-he-thong-camera-an-ninh-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-sua-chua-khu-nha-dieu-tri-2-tang-khoa-phcn-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-sua-chua-khu-nha-dieu-tri-2-tang-khoa-phcn-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-sua-chua-may-dien-cham-khong-dung-kim-tai-khoa-nhi-than/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-sua-chua-may-dien-cham-khong-dung-kim-tai-khoa-nhi-than",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thi-cong-sua-chua-cai-tao-hang-muc-phu-tro-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thi-cong-sua-chua-cai-tao-hang-muc-phu-tro-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thi-cong-sua-chua-khoa-noi-va-khoa-phu-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thi-cong-sua-chua-khoa-noi-va-khoa-phu-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thi-cong-sua-chua-khoa-phu-khoa-noi-va-ngoai-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thi-cong-sua-chua-khoa-phu-khoa-noi-va-ngoai-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thiet-bi-cong-nghe-dien-tu-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thiet-bi-cong-nghe-dien-tu-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thiet-bi-van-phong-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thiet-bi-van-phong-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-thiet-ke-va-lap-dat-bang-bien-va-so-do-chi-dan-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-thiet-ke-va-lap-dat-bang-bien-va-so-do-chi-dan-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-trang-thiet-bi-noi-that-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-trang-thiet-bi-noi-that-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bao-gia-vat-tu-van-phong-pham-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-bao-gia-vat-tu-van-phong-pham-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-bien-ban-thao-do-niem-yet-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024/",
+      "to": "/cong-khai/v-v-bien-ban-thao-do-niem-yet-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-bien-ban-thao-do-niem-yet/",
+      "to": "/cong-khai/v-v-bien-ban-thao-do-niem-yet",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-bien-ban-thao-go-niem-yet-cong-khai-quyet-toan-nsnn-nam-2024/",
+      "to": "/cong-khai/v-v-bien-ban-thao-go-niem-yet-cong-khai-quyet-toan-nsnn-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-cung-cap-lap-dat-dieu-hoa-cua-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-cung-cap-lap-dat-dieu-hoa-cua-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-hang-hoa-vat-tu-phuc-vu-cong-tac-ksnk-benh-vien-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-hang-hoa-vat-tu-phuc-vu-cong-tac-ksnk-benh-vien-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-hoa-chat-vat-tu-xet-nghiem-thiet-bi-y-te-dau-thau-su-dung-thuong-xuyen-tai-bvyhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-hoa-chat-vat-tu-xet-nghiem-thiet-bi-y-te-dau-thau-su-dung-thuong-xuyen-tai-bvyhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-hoa-chat-vat-tu-xet-nghiem-vat-tu-tieu-hao-su-dung-thuong-xuyen-tai-benh-vien-yhctnd-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-hoa-chat-vat-tu-xet-nghiem-vat-tu-tieu-hao-su-dung-thuong-xuyen-tai-benh-vien-yhctnd-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-hoa-chat-xu-ly-nuoc-thai-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-hoa-chat-xu-ly-nuoc-thai-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-mu-cua-may-dien-nao-do-va-dien-cuc-may-do-luu-huyet-nao/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-mu-cua-may-dien-nao-do-va-dien-cuc-may-do-luu-huyet-nao",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-mua-sam-may-moc-trang-thiet-bi-y-te-cua-bvyhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-mua-sam-may-moc-trang-thiet-bi-y-te-cua-bvyhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-bao-gia-thiet-ke-va-in-an-lich-phong-bi-va-thiep-chuc-tet-nam-2026-cua-bvyhctnd/",
+      "to": "/dau-thau-mua-sam/v-v-chao-bao-gia-thiet-ke-va-in-an-lich-phong-bi-va-thiep-chuc-tet-nam-2026-cua-bvyhctnd",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-bao-duong-sua-chua-he-thong-ro-tai-cac-diem-uong-nuoc-cua-benh-vien-yhct-nam-dinh-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-bao-duong-sua-chua-he-thong-ro-tai-cac-diem-uong-nuoc-cua-benh-vien-yhct-nam-dinh-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-bao-tri-phan-mem-quan-ly-benh-vien-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-bao-tri-phan-mem-quan-ly-benh-vien-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-chuong-trinh-ngoai-kiem-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-chuong-trinh-ngoai-kiem-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-chup-anh-quay-phim-flycam-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-chup-anh-quay-phim-flycam-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-sua-chua-thay-the-trang-thiet-bi-y-te/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-sua-chua-thay-the-trang-thiet-bi-y-te",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-truyen-thong-lam-phong-su-ky-niem-60-nam-ngay-thanh-lap-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-truyen-thong-lam-phong-su-ky-niem-60-nam-ngay-thanh-lap-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau-goi-thau-cung-cap-thiet-bi-va-phan-mem-phuc-vu-trien-khai-benh-an-dien-tu/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau-goi-thau-cung-cap-thiet-bi-va-phan-mem-phuc-vu-trien-khai-benh-an-dien-tu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau-mua-sam-vi-thuoc-co-truyen/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau-mua-sam-vi-thuoc-co-truyen",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-dich-vu-tu-van-dau-thau",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-quan-ao-dong-phuc-theo-kich-thuoc-cho-can-bo-vien-chuc-va-nguoi-lao-dong-bvyhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-quan-ao-dong-phuc-theo-kich-thuoc-cho-can-bo-vien-chuc-va-nguoi-lao-dong-bvyhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-so-ky-yeu-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-so-ky-yeu-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-cap-vat-pham-qua-tang-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-cap-vat-pham-qua-tang-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-cung-ung-dich-vu-bao-tri-bao-duong-thang-may-nam-2025-cua-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-cung-ung-dich-vu-bao-tri-bao-duong-thang-may-nam-2025-cua-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-dich-vu-do-kiem-xa-va-kiem-dinh-thiet-bi-x-quang-tong-hop-tai-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-dich-vu-do-kiem-xa-va-kiem-dinh-thiet-bi-x-quang-tong-hop-tai-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-dich-vu-thu-gom-van-chuyen-va-xu-ly-chat-thai-y-te-nguy-hai-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-dich-vu-thu-gom-van-chuyen-va-xu-ly-chat-thai-y-te-nguy-hai-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-do-dien-tro-he-thong-tiep-dia/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-do-dien-tro-he-thong-tiep-dia",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-do-muc-may-in-sua-chua-thay-the-cac-thiet-bi-tin-hoc-van-phong-cho-benh-vien-yhct-nam-dinh-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-do-muc-may-in-sua-chua-thay-the-cac-thiet-bi-tin-hoc-van-phong-cho-benh-vien-yhct-nam-dinh-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-kiem-dinh-thang-may/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-kiem-dinh-thang-may",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-lich-tet-2025-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-lich-tet-2025-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-may-do-quan-ao-dong-phuc-cho-can-bo-vien-chuc-va-nguoi-lao-dong-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-may-do-quan-ao-dong-phuc-cho-can-bo-vien-chuc-va-nguoi-lao-dong-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-mua-sam-dau-doc-van-tay/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-mua-sam-dau-doc-van-tay",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-phun-thuoc-muoi-benh-vien-yhct-nam-dinh-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-phun-thuoc-muoi-benh-vien-yhct-nam-dinh-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-pin-2025/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-pin-2025",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-sua-chua-bao-duong-va-nang-cap-tram-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-sua-chua-bao-duong-va-nang-cap-tram-xu-ly-nuoc-thai-y-te-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-thay-the-thiet-ke-va-lap-dat-bang-bien-cho-benh-vien-y-hoc-co-truyen-nam-dinh-sau-khi-sap-nhap-tinh/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-thay-the-thiet-ke-va-lap-dat-bang-bien-cho-benh-vien-y-hoc-co-truyen-nam-dinh-sau-khi-sap-nhap-tinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-van-phong-pham-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-van-phong-pham-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-vat-tu-hang-hoa-lam-ve-sinh-quy-iii-nam-2025/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-vat-tu-hang-hoa-lam-ve-sinh-quy-iii-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-chao-gia-vat-tu-hang-hoa-lam-ve-sinh-quy-iv-nam-2025/",
+      "to": "/dau-thau-mua-sam/v-v-chao-gia-vat-tu-hang-hoa-lam-ve-sinh-quy-iv-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-co-so-kham-benh-chua-benh-dap-ung-yeu-cau-nghi-dinh-so-111-2017-nd-cp-ngay-05-10-2017/",
+      "to": "/thong-bao/v-v-cong-bo-co-so-kham-benh-chua-benh-dap-ung-yeu-cau-nghi-dinh-so-111-2017-nd-cp-ngay-05-10-2017",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2023/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2024/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-2/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-3/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-3",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-2/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-3/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-3",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-4/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-4",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-5/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-5",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-6/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-6",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-7/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-7",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-2/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-3/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-3",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-4/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-4",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-5/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025-5",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-tai-san-cong-nam-2025/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinh-quan-ly-su-dung-tai-san-cong-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-bo-cong-khai-tinh-hinhdau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024/",
+      "to": "/cong-khai/v-v-cong-bo-cong-khai-tinh-hinhdau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-bo-sung-du-toan-ngan-sach-nha-nuoc-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-bo-sung-du-toan-ngan-sach-nha-nuoc-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2022/",
+      "to": "/cong-khai/v-v-cong-khai-quyet-toan-ngan-sach-nha-nuoc-va-hoat-dong-san-xuat-kinh-doanh-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-2/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-su-ly-tai-san-cong-cua-don-vi-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-su-ly-tai-san-cong-cua-don-vi-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2025/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2023/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2025/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2023/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2023/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iv-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-quy-iii-nam-2025/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-quy-iii-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-quy-iv-2025-va-ca-nam-2025/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-quy-iv-2025-va-ca-nam-2025",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cong-khai-tinh-hinh-thuc-hien-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2024/",
+      "to": "/cong-khai/v-v-cong-khai-tinh-hinh-thuc-hien-thu-chi-ngan-sach-quy-ii-va-6-thang-dau-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-cung-cap-may-sieu-am-dieu-tri-phuc-vu-cong-tac-chuyen-mon-cho-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-cung-cap-may-sieu-am-dieu-tri-phuc-vu-cong-tac-chuyen-mon-cho-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-lap-dat-duong-day-cap-vx150-cap-dien-noi-hoi-dot-dien-cong-suat-140-kg-h-ap-suat-lam-viec-6kg-cm%c2%b2-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-lap-dat-duong-day-cap-vx150-cap-dien-noi-hoi-dot-dien-cong-suat-140-kg-h-ap-suat-lam-viec-6kg-cm%c2%b2-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-lap-dat-man-hinh-led-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-lap-dat-man-hinh-led-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-lap-dat-vach-ngan-hanh-lang-cac-phong-khu-nha-kham-chua-benh-khoa-ngoai-va-sua-chua-khu-nha-duoc-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-lap-dat-vach-ngan-hanh-lang-cac-phong-khu-nha-kham-chua-benh-khoa-ngoai-va-sua-chua-khu-nha-duoc-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-lap-dung-vach-ngan-cua-di-ben-ngoai-khu-ve-sinh-nha-5-tang-tu-tang-1-den-tang-5-benh-vien-yhct-tinh-nam-dinh-2/",
+      "to": "/thong-bao/v-v-lap-dung-vach-ngan-cua-di-ben-ngoai-khu-ve-sinh-nha-5-tang-tu-tang-1-den-tang-5-benh-vien-yhct-tinh-nam-dinh-2",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/v-v-moi-chao-gia-cung-cap-dich-vu-an-uong-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-moi-chao-gia-cung-cap-dich-vu-an-uong-ky-niem-60-nam-ngay-thanh-lap-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-moi-chao-gia-cung-cap-dich-vu-an-uong-tong-ket-cong-tac-nam-2025-cua-benh-vien-yhct-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-moi-chao-gia-cung-cap-dich-vu-an-uong-tong-ket-cong-tac-nam-2025-cua-benh-vien-yhct-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-moi-tham-dinh-gia-duoc-lieu/",
+      "to": "/dau-thau-mua-sam/v-v-moi-tham-dinh-gia-duoc-lieu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-sua-chua-thay-the-cua-tang-1-khu-nha-dieu-tri-2-tang-khoa-phuc-hoi-chuc-nang-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-sua-chua-thay-the-cua-tang-1-khu-nha-dieu-tri-2-tang-khoa-phuc-hoi-chuc-nang-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-tang-cuong-cong-tac-truyen-thong-phong-chong-benh-bach-cau/",
+      "to": "/thong-bao/v-v-tang-cuong-cong-tac-truyen-thong-phong-chong-benh-bach-cau",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/v-v-thao-go-niem-yet-cong-khai-quyet-toan-nsnn-va-hoat-dong-san-xuat-kinh-doanh-nam-2022/",
+      "to": "/cong-khai/v-v-thao-go-niem-yet-cong-khai-quyet-toan-nsnn-va-hoat-dong-san-xuat-kinh-doanh-nam-2022",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-thao-go-niem-yet-cong-khai-so-lieu-bo-sung-du-toan-nsnn-nam-2024/",
+      "to": "/cong-khai/v-v-thao-go-niem-yet-cong-khai-so-lieu-bo-sung-du-toan-nsnn-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2024/",
+      "to": "/cong-khai/v-v-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2024",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2023/",
+      "to": "/cong-khai/v-v-thao-go-niem-yet-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-iii-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/v-v-thay-moi-toan-bo-he-thong-cap-nuoc-noi-tuyen-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-thay-moi-toan-bo-he-thong-cap-nuoc-noi-tuyen-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-thu-moi-bao-gia-quan-trac-moi-truong-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-thu-moi-bao-gia-quan-trac-moi-truong-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-tu-van-tham-dinh-gia-duoc-lieu-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-tu-van-tham-dinh-gia-duoc-lieu-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-tuyen-truyen-chao-mung-dai-hoi-dang-bo-cac-cap-va-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-chao-mung-ky-niem-80-nam-ngay-cach-mang-thang-tam-va-quoc-khanh-nuoc-cong-hoa-xa-hoi-chu-nghia-vi/",
+      "to": "/thong-bao/v-v-tuyen-truyen-chao-mung-dai-hoi-dang-bo-cac-cap-va-dai-hoi-dai-bieu-toan-quoc-lan-thu-xiv-cua-dang-chao-mung-ky-niem-80-nam-ngay-cach-mang-thang-tam-va-quoc-khanh-nuoc-cong-hoa-xa-hoi-chu-nghia-vi",
+      "statusCode": 301,
+      "reason": "legacy-Notice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-bao-gia-dieu-hoa-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-bao-gia-dieu-hoa-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-bao-gia-hom-ton-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-bao-gia-hom-ton-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-bao-gia-tivi-may-tinh-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-bao-gia-tivi-may-tinh-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-chao-gia-cung-ung-dich-vu-bao-tri-bao-duong-thang-may-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-chao-gia-cung-ung-dich-vu-bao-tri-bao-duong-thang-may-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-chao-gia-cung-ung-tui-nilon-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-chao-gia-cung-ung-tui-nilon-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-v-ve-viec-tham-dinh-gia-duoc-lieu/",
+      "to": "/dau-thau-mua-sam/v-v-ve-viec-tham-dinh-gia-duoc-lieu",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/v-vchao-bao-gia-thuoc-duoc-lieu-thuoc-co-truyen-phuc-vu-cong-tac-chuyen-mon-cho-benh-vien-yhctnd-nam-2026/",
+      "to": "/dau-thau-mua-sam/v-vchao-bao-gia-thuoc-duoc-lieu-thuoc-co-truyen-phuc-vu-cong-tac-chuyen-mon-cho-benh-vien-yhctnd-nam-2026",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ve-viec-bao-gia-phi-bao-hiem-cho-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/dau-thau-mua-sam/ve-viec-bao-gia-phi-bao-hiem-cho-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ve-viec-bao-gia-vat-tu-vat-lieu-hang-hoa-cua-benh-vien/",
+      "to": "/dau-thau-mua-sam/ve-viec-bao-gia-vat-tu-vat-lieu-hang-hoa-cua-benh-vien",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ve-viec-cong-bo-cong-khai-bo-sung-du-toan-ngan-sach-nha-nuoc-nam-2023/",
+      "to": "/cong-khai/ve-viec-cong-bo-cong-khai-bo-sung-du-toan-ngan-sach-nha-nuoc-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-2/",
+      "to": "/cong-khai/ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023-2",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023/",
+      "to": "/cong-khai/ve-viec-cong-bo-cong-khai-tinh-hinh-dau-tu-xay-dung-mua-sam-giao-thue-tai-san-cong-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/ve-viec-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2023/",
+      "to": "/cong-khai/ve-viec-cong-khai-tinh-hinh-thuc-hien-du-toan-thu-chi-ngan-sach-quy-i-nam-2023",
+      "statusCode": 301,
+      "reason": "legacy-PublicDisclosure-route-normalization"
+    },
+    {
+      "from": "/ve-viec-in-an-so-sach-giay-to-bia-benh-an-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/tin-tuc/ve-viec-in-an-so-sach-giay-to-bia-benh-an-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/ve-viec-mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/ve-viec-mua-cui-trau-dot-lo-hoi-phuc-vu-cong-tac-sac-thuoc-cho-benh-nhan-cua-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ve-viec-mua-gang-tay-y-te-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/ve-viec-mua-gang-tay-y-te-phuc-vu-chuyen-mon-cho-benh-vien-yhct-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/ve-viec-xay-do-san-vuon-be-tong-phia-sau-khoa-phuc-hoi-chuc-nang-benh-vien-y-hoc-co-truyen-nam-dinh/",
+      "to": "/tin-tuc/ve-viec-xay-do-san-vuon-be-tong-phia-sau-khoa-phuc-hoi-chuc-nang-benh-vien-y-hoc-co-truyen-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/video/",
+      "to": "/tin-tuc/video",
+      "statusCode": 301,
+      "reason": "legacy-Post-route-normalization"
+    },
+    {
+      "from": "/vv-bao-gia-man-hinh-led-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/vv-bao-gia-man-hinh-led-nam-2024-cua-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    },
+    {
+      "from": "/vv-bao-gia-tu-an-toan-sinh-hoc-cap-ii-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh/",
+      "to": "/dau-thau-mua-sam/vv-bao-gia-tu-an-toan-sinh-hoc-cap-ii-cho-benh-vien-y-hoc-co-truyen-tinh-nam-dinh",
+      "statusCode": 301,
+      "reason": "legacy-ProcurementNotice-route-normalization"
+    }
+  ]
+}

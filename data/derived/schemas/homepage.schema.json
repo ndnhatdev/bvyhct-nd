@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "homepage.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "sections"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "purpose"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "purpose": { "type": "string" },
+          "primaryActions": { "type": "array" },
+          "visual": { "type": "object" },
+          "dataSources": { "type": "array" },
+          "targets": { "type": "array" },
+          "feeds": { "type": "array" }
+        }
+      }
+    }
+  }
+}

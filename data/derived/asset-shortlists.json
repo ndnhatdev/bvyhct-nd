@@ -1,0 +1,309 @@
+{
+  "$schema": "./schemas/asset-shortlists.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "selectionCriteria": [
+    "ưu tiên ảnh thật của bệnh viện",
+    "ưu tiên ảnh có ngữ cảnh chuyên môn hoặc hoạt động thật",
+    "ưu tiên ảnh gắn với bản sắc bệnh viện YHCT Nam Định",
+    "ảnh vẫn cần crop review ở giai đoạn dựng UI thật"
+  ],
+  "sections": {
+    "hero": [
+      {
+        "slug": "loi-gioi-thieu",
+        "title": "Lời giới thiệu",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/loi-gioi-thieu/",
+        "featuredMediaId": 2220,
+        "featuredMedia": {
+          "id": 2220,
+          "slug": "untitled-1",
+          "title": "Untitled-1",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/Untitled-1.png",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/untitled-1/",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/Untitled-1.png",
+          "mediaType": "image",
+          "mimeType": "image/png",
+          "assetKind": "image",
+          "postParent": null,
+          "altText": "",
+          "filesize": null,
+          "width": 960,
+          "height": 480
+        },
+        "rationale": "Ảnh gốc gắn với trang giới thiệu tổng quan, phù hợp cho nhận diện bệnh viện ở hero.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8",
+        "title": "🌿 BỆNH VIỆN Y HỌC CỔ TRUYỀN ĐÓN TIẾP ĐOÀN TRƯỜNG ĐẠI HỌC BAYLOR (HOA KỲ) ✨",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/",
+        "featuredMediaId": 3985,
+        "featuredMedia": {
+          "id": 3985,
+          "slug": "5-20",
+          "title": "5",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2025/07/5-4.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/5-20/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2025/07/5-4.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 3972,
+          "altText": "",
+          "filesize": 181772,
+          "width": 1276,
+          "height": 956
+        },
+        "rationale": "Ảnh hoạt động thật, tạo cảm giác chuyên nghiệp và sống động cho hero phụ hoặc hero alternate.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "gap-mat-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024",
+        "title": "Gặp mặt kỷ niệm 69 năm Ngày Thầy thuốc Việt Nam (27/2/1955 – 27/2/2024)",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/gap-mat-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024/",
+        "featuredMediaId": 3134,
+        "featuredMedia": {
+          "id": 3134,
+          "slug": "1-14",
+          "title": "1",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2024/03/1-1-scaled.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/gap-mat-ky-niem-69-nam-ngay-thay-thuoc-viet-nam-27-2-1955-27-2-2024/1-14/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2024/03/1-1-scaled.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 3133,
+          "altText": "",
+          "filesize": 667475,
+          "width": 2560,
+          "height": 1707
+        },
+        "rationale": "Ảnh sự kiện bệnh viện thật, phù hợp làm hero phụ hoặc spotlight card.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      }
+    ],
+    "about": [
+      {
+        "slug": "lich-su-hinh-thanh-va-phat-trien",
+        "title": "Lịch sử hình thành và phát triển",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/lich-su-hinh-thanh-va-phat-trien/",
+        "featuredMediaId": 2326,
+        "featuredMedia": {
+          "id": 2326,
+          "slug": "8b738b400d33ea6db322",
+          "title": "8b738b400d33ea6db322",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/8b738b400d33ea6db322.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/8b738b400d33ea6db322/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/8b738b400d33ea6db322.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 2319,
+          "altText": "",
+          "filesize": null,
+          "width": 1280,
+          "height": 960
+        },
+        "rationale": "Ảnh gắn với narrative lịch sử, phù hợp section about/history.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "hinh-anh-hoat-dong-cua-benh-vien",
+        "title": "Hình ảnh hoạt động của bệnh viện.",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/",
+        "featuredMediaId": 2322,
+        "featuredMedia": {
+          "id": 2322,
+          "slug": "53fd4ddacba92cf775b8",
+          "title": "53fd4ddacba92cf775b8",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/53fd4ddacba92cf775b8.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/53fd4ddacba92cf775b8/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/53fd4ddacba92cf775b8.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 2319,
+          "altText": "",
+          "filesize": null,
+          "width": 1280,
+          "height": 960
+        },
+        "rationale": "Ảnh gallery nền tảng, phù hợp collage about khi kể về hoạt động bệnh viện.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "hoat-dong-cua-cac-to-chuc-dang-doan-the",
+        "title": "Hoạt động của các tổ chức Đảng, Đoàn thể",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/hoat-dong-cua-cac-to-chuc-dang-doan-the/",
+        "featuredMediaId": 2334,
+        "featuredMedia": {
+          "id": 2334,
+          "slug": "fbb0956c121ff541ac0e",
+          "title": "fbb0956c121ff541ac0e",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/fbb0956c121ff541ac0e.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/hoat-dong-cua-cac-to-chuc-dang-doan-the/fbb0956c121ff541ac0e/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/fbb0956c121ff541ac0e.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 2329,
+          "altText": "",
+          "filesize": null,
+          "width": 1280,
+          "height": 960
+        },
+        "rationale": "Ảnh thật giàu bối cảnh nội bộ, phù hợp kể về tổ chức và đời sống bệnh viện.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      }
+    ],
+    "news": [
+      {
+        "slug": "benh-vien-y-hoc-co-truyen-tinh-nam-dinh-to-chuc-thanh-cong-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet",
+        "title": "Bệnh viện Y học cổ truyền tỉnh Nam Định tổ chức thành công Hội thi “Đổi mới phong cách, thái độ phục vụ của nhân viên Y tế theo AIDET”.",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/benh-vien-y-hoc-co-truyen-tinh-nam-dinh-to-chuc-thanh-cong-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet/",
+        "featuredMediaId": 3374,
+        "featuredMedia": {
+          "id": 3374,
+          "slug": "1-anh-dai-dien-hoi-thi",
+          "title": "1. ảnh đại diện hội thi",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2024/05/1.-anh-dai-dien-hoi-thi.png",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/benh-vien-y-hoc-co-truyen-tinh-nam-dinh-to-chuc-thanh-cong-hoi-thi-doi-moi-phong-cach-thai-do-phuc-vu-cua-nhan-vien-y-te-theo-aidet/1-anh-dai-dien-hoi-thi/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2024/05/1.-anh-dai-dien-hoi-thi.png",
+          "mediaType": "image",
+          "mimeType": "image/png",
+          "assetKind": "image",
+          "postParent": 3373,
+          "altText": "",
+          "filesize": 2934971,
+          "width": 2736,
+          "height": 1824
+        },
+        "rationale": "Ảnh hoạt động thật, phù hợp card tin bệnh viện.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "to-chuc-thuc-hien-tich-hop-so-suc-khoe-dien-tu-tren-vneid-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh%c2%b7",
+        "title": "Tổ chức thực hiện tích hợp Sổ sức khoẻ điện tử trên VNeID tại Bệnh viện Y học cổ truyền tỉnh Nam Định.",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/to-chuc-thuc-hien-tich-hop-so-suc-khoe-dien-tu-tren-vneid-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh%c2%b7/",
+        "featuredMediaId": 3768,
+        "featuredMedia": {
+          "id": 3768,
+          "slug": "1-21",
+          "title": "1",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2025/04/1.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/to-chuc-thuc-hien-tich-hop-so-suc-khoe-dien-tu-tren-vneid-tai-benh-vien-y-hoc-co-truyen-tinh-nam-dinh%c2%b7/1-21/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2025/04/1.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 3767,
+          "altText": "",
+          "filesize": 326113,
+          "width": 963,
+          "height": 1284
+        },
+        "rationale": "Ảnh phản ánh hoạt động hiện đại, phù hợp block news/progress.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8",
+        "title": "🌿 BỆNH VIỆN Y HỌC CỔ TRUYỀN ĐÓN TIẾP ĐOÀN TRƯỜNG ĐẠI HỌC BAYLOR (HOA KỲ) ✨",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/",
+        "featuredMediaId": 3985,
+        "featuredMedia": {
+          "id": 3985,
+          "slug": "5-20",
+          "title": "5",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2025/07/5-4.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/5-20/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2025/07/5-4.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 3972,
+          "altText": "",
+          "filesize": 181772,
+          "width": 1276,
+          "height": 956
+        },
+        "rationale": "Ảnh thật có sức hút thị giác, phù hợp bài nổi bật ở news hub.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      }
+    ],
+    "contact": [
+      {
+        "slug": "loi-gioi-thieu",
+        "title": "Lời giới thiệu",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/loi-gioi-thieu/",
+        "featuredMediaId": 2220,
+        "featuredMedia": {
+          "id": 2220,
+          "slug": "untitled-1",
+          "title": "Untitled-1",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/Untitled-1.png",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/untitled-1/",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/Untitled-1.png",
+          "mediaType": "image",
+          "mimeType": "image/png",
+          "assetKind": "image",
+          "postParent": null,
+          "altText": "",
+          "filesize": null,
+          "width": 960,
+          "height": 480
+        },
+        "rationale": "Ứng viên an toàn cho background contact vì gắn với nhận diện bệnh viện tổng quan.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "lich-su-hinh-thanh-va-phat-trien",
+        "title": "Lịch sử hình thành và phát triển",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/lich-su-hinh-thanh-va-phat-trien/",
+        "featuredMediaId": 2326,
+        "featuredMedia": {
+          "id": 2326,
+          "slug": "8b738b400d33ea6db322",
+          "title": "8b738b400d33ea6db322",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/8b738b400d33ea6db322.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/8b738b400d33ea6db322/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/8b738b400d33ea6db322.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 2319,
+          "altText": "",
+          "filesize": null,
+          "width": 1280,
+          "height": 960
+        },
+        "rationale": "Có thể dùng cho contact/about nếu cần chất liệu kiến trúc hoặc lịch sử.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      },
+      {
+        "slug": "hinh-anh-hoat-dong-cua-benh-vien",
+        "title": "Hình ảnh hoạt động của bệnh viện.",
+        "legacyUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/",
+        "featuredMediaId": 2322,
+        "featuredMedia": {
+          "id": 2322,
+          "slug": "53fd4ddacba92cf775b8",
+          "title": "53fd4ddacba92cf775b8",
+          "sourceUrl": "https://benhvienyhoccotruyennd.com/wp-content/uploads/2019/08/53fd4ddacba92cf775b8.jpg",
+          "legacyAttachmentUrl": "https://benhvienyhoccotruyennd.com/hinh-anh-hoat-dong-cua-benh-vien/53fd4ddacba92cf775b8/#main",
+          "localRelativePath": "benhvienyhoccotruyennd.com/assets/wp-content/uploads/2019/08/53fd4ddacba92cf775b8.jpg",
+          "mediaType": "image",
+          "mimeType": "image/jpeg",
+          "assetKind": "image",
+          "postParent": 2319,
+          "altText": "",
+          "filesize": null,
+          "width": 1280,
+          "height": 960
+        },
+        "rationale": "Phù hợp phương án contact dùng ảnh hoạt động bệnh viện thay vì stock clinic.",
+        "reviewStatus": "semantic-shortlist-pending-crop-review"
+      }
+    ]
+  }
+}

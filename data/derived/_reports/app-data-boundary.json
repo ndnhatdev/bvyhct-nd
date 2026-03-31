@@ -1,0 +1,7 @@
+{
+  "checkedAt": "2026-03-31T18:34:26+00:00",
+  "status": "pass",
+  "appExists": false,
+  "violations": [],
+  "note": "`apps/web` chưa tồn tại, nên hiện tại chưa có runtime consumer nào vi phạm nguyên tắc chỉ đọc từ data/derived."
+}

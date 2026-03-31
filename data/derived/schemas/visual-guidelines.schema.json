@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "visual-guidelines.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "brandDirection", "palette", "typography", "cardSystem", "imageRules", "iconSystem", "motifSystem"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "brandDirection": { "type": "object" },
+    "palette": { "type": "object" },
+    "typography": { "type": "object" },
+    "cardSystem": { "type": "object" },
+    "imageRules": { "type": "object" },
+    "iconSystem": { "type": "object" },
+    "motifSystem": { "type": "object" }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "posts.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "contentTypeRoutes", "counts", "items"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "contentTypeRoutes": { "type": "object" },
+    "counts": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacyType",
+          "contentType",
+          "legacyUrl",
+          "legacyPath",
+          "route",
+          "slug",
+          "title",
+          "date",
+          "modified",
+          "categories",
+          "tags",
+          "excerptText",
+          "contentText",
+          "excerptHtml",
+          "contentHtml",
+          "attachmentUrls",
+          "featuredMediaId",
+          "featuredMedia"
+        ],
+        "properties": {
+          "id": { "type": "integer" },
+          "legacyType": { "type": "string" },
+          "contentType": { "type": "string" },
+          "legacyUrl": { "type": "string" },
+          "legacyPath": { "type": "string" },
+          "route": { "type": "string" },
+          "slug": { "type": "string" },
+          "title": { "type": "string" },
+          "date": { "type": "string" },
+          "modified": { "type": "string" },
+          "categories": { "type": "array" },
+          "tags": { "type": "array" },
+          "excerptText": { "type": ["string", "null"] },
+          "contentText": { "type": ["string", "null"] },
+          "excerptHtml": { "type": "string" },
+          "contentHtml": { "type": "string" },
+          "attachmentUrls": { "type": "array" },
+          "featuredMediaId": { "type": ["integer", "null"] },
+          "featuredMedia": { "type": ["object", "null"] }
+        }
+      }
+    }
+  }
+}

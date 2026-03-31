@@ -1,0 +1,147 @@
+{
+  "$schema": "./schemas/homepage.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "sections": [
+    {
+      "id": "hero",
+      "title": "Bệnh viện Y học Cổ truyền Nam Định",
+      "purpose": "Giới thiệu nhanh bệnh viện, định vị chuyên môn và CTA chính",
+      "primaryActions": [
+        {
+          "label": "Xem tin mới",
+          "href": "/tin-tuc"
+        },
+        {
+          "label": "Liên hệ",
+          "href": "/lien-he"
+        }
+      ],
+      "visual": {
+        "motifs": [
+          "trong-dong-quarter",
+          "lotus-line-art"
+        ],
+        "imageSlots": [
+          "hero-primary",
+          "hero-secondary"
+        ]
+      },
+      "dataSources": [
+        "site-config",
+        "pages:gioi-thieu"
+      ]
+    },
+    {
+      "id": "quick-links",
+      "title": "Truy cập nhanh",
+      "purpose": "Điều hướng đến nhóm nội dung quan trọng nhất",
+      "dataSources": [
+        "navigation"
+      ],
+      "targets": [
+        "/chuyen-khoa",
+        "/thong-tin-thuoc",
+        "/dau-thau-mua-sam",
+        "/cong-khai",
+        "/thu-vien-anh",
+        "/lien-he"
+      ]
+    },
+    {
+      "id": "about",
+      "title": "Giới thiệu bệnh viện",
+      "purpose": "Lịch sử, vai trò, thế mạnh và bản sắc y học cổ truyền",
+      "dataSources": [
+        "pages:loi-gioi-thieu",
+        "pages:lich-su-hinh-thanh-va-phat-trien",
+        "pages:nhung-phan-thuong-cao-quy"
+      ],
+      "visual": {
+        "motifs": [
+          "trong-dong-ring-thin",
+          "lotus-soft-watermark"
+        ],
+        "imageSlots": [
+          "about-collage"
+        ]
+      }
+    },
+    {
+      "id": "departments",
+      "title": "Chuyên khoa & Phòng ban",
+      "purpose": "Liệt kê landing page thật cho phòng ban và khoa",
+      "dataSources": [
+        "pages:planned-departments"
+      ]
+    },
+    {
+      "id": "process",
+      "title": "Quy trình khám chữa bệnh",
+      "purpose": "Giải thích hành trình người bệnh bằng icon/process blocks",
+      "dataSources": [
+        "manual-copy-required"
+      ],
+      "visual": {
+        "motifs": [
+          "am-duong-minimal",
+          "am-duong-ring"
+        ]
+      }
+    },
+    {
+      "id": "news-hub",
+      "title": "Tin mới / Thông báo / Công khai / Thông tin thuốc",
+      "purpose": "Hiển thị block tin thật theo đúng content type mới",
+      "dataSources": [
+        "posts"
+      ],
+      "feeds": [
+        "Post",
+        "Notice",
+        "PublicDisclosure",
+        "DrugSafetyPost"
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Thư viện ảnh hoạt động",
+      "purpose": "Hiển thị hình ảnh thật của bệnh viện",
+      "dataSources": [
+        "posts:Gallery"
+      ]
+    },
+    {
+      "id": "patient-guide",
+      "title": "Hướng dẫn người bệnh",
+      "purpose": "FAQ hoặc hướng dẫn khám chữa bệnh",
+      "dataSources": [
+        "manual-copy-required"
+      ],
+      "visual": {
+        "motifs": [
+          "lotus-soft-watermark",
+          "herb-line-pattern"
+        ]
+      }
+    },
+    {
+      "id": "contact",
+      "title": "Liên hệ",
+      "purpose": "Thông tin liên hệ, bản đồ và hỗ trợ người bệnh",
+      "dataSources": [
+        "pages:lien-he",
+        "site-config"
+      ],
+      "visual": {
+        "motifs": [
+          "lotus-line-art",
+          "serpentine-medical-seal"
+        ],
+        "imageSlots": [
+          "contact-background"
+        ]
+      }
+    }
+  ]
+}

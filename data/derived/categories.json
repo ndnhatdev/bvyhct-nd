@@ -1,0 +1,80 @@
+{
+  "$schema": "./schemas/categories.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "legacyCategories": [
+    {
+      "id": 135,
+      "name": "Cơ cấu - Tổ chức",
+      "slug": "co-cau-to-chuc",
+      "count": 1,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/co-cau-to-chuc/",
+      "mappedPrimaryType": "Page",
+      "mappedPrimaryRoute": "/gioi-thieu/co-cau-to-chuc"
+    },
+    {
+      "id": 134,
+      "name": "Giới thiệu",
+      "slug": "gioi-thieu",
+      "count": 3,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/gioi-thieu/",
+      "mappedPrimaryType": "Page",
+      "mappedPrimaryRoute": "/gioi-thieu"
+    },
+    {
+      "id": 137,
+      "name": "Hình ảnh",
+      "slug": "hinh-anh",
+      "count": 10,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/hinh-anh/",
+      "mappedPrimaryType": "Gallery",
+      "mappedPrimaryRoute": "/thu-vien-anh"
+    },
+    {
+      "id": 136,
+      "name": "Hoạt động",
+      "slug": "hoat-dong",
+      "count": 17,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/hoat-dong/",
+      "mappedPrimaryType": "ActivityPost",
+      "mappedPrimaryRoute": "/hoat-dong-doan-the"
+    },
+    {
+      "id": 138,
+      "name": "Thông tin thuốc",
+      "slug": "thong-tin-thuoc",
+      "count": 18,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/thong-tin-thuoc/",
+      "mappedPrimaryType": "DrugSafetyPost",
+      "mappedPrimaryRoute": "/thong-tin-thuoc"
+    },
+    {
+      "id": 1,
+      "name": "Tin tức",
+      "slug": "tin-tuc",
+      "count": 248,
+      "legacyLink": "https://benhvienyhoccotruyennd.com/category/tin-tuc/",
+      "mappedPrimaryType": "mixed",
+      "mappedPrimaryRoute": "/tin-tuc"
+    }
+  ],
+  "contentTypeCounts": {
+    "PublicDisclosure": 75,
+    "ProcurementNotice": 127,
+    "ActivityPost": 8,
+    "Notice": 12,
+    "Post": 21,
+    "Gallery": 10,
+    "DrugSafetyPost": 18
+  },
+  "contentTypeRoutes": {
+    "Post": "/tin-tuc",
+    "Notice": "/thong-bao",
+    "ProcurementNotice": "/dau-thau-mua-sam",
+    "PublicDisclosure": "/cong-khai",
+    "DrugSafetyPost": "/thong-tin-thuoc",
+    "ActivityPost": "/hoat-dong-doan-the",
+    "Gallery": "/thu-vien-anh",
+    "Page": "/gioi-thieu"
+  }
+}

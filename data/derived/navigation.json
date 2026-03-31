@@ -1,0 +1,128 @@
+{
+  "$schema": "./schemas/navigation.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "items": [
+    {
+      "label": "Trang chủ",
+      "href": "/",
+      "kind": "primary"
+    },
+    {
+      "label": "Giới thiệu",
+      "href": "/gioi-thieu",
+      "kind": "primary",
+      "children": [
+        {
+          "label": "Lời giới thiệu",
+          "href": "/gioi-thieu/loi-gioi-thieu"
+        },
+        {
+          "label": "Lịch sử hình thành và phát triển",
+          "href": "/gioi-thieu/lich-su-hinh-thanh-va-phat-trien"
+        },
+        {
+          "label": "Những phần thưởng cao quý",
+          "href": "/gioi-thieu/nhung-phan-thuong-cao-quy"
+        },
+        {
+          "label": "Cơ cấu tổ chức",
+          "href": "/gioi-thieu/co-cau-to-chuc"
+        }
+      ]
+    },
+    {
+      "label": "Chuyên khoa & Phòng ban",
+      "href": "/chuyen-khoa",
+      "kind": "primary",
+      "children": [
+        {
+          "label": "Ban giám đốc",
+          "href": "/chuyen-khoa/ban-giam-doc"
+        },
+        {
+          "label": "Các phòng chức năng",
+          "href": "/chuyen-khoa#phong-ban"
+        },
+        {
+          "label": "Các khoa lâm sàng",
+          "href": "/chuyen-khoa#khoa-lam-sang"
+        },
+        {
+          "label": "Các khoa cận lâm sàng",
+          "href": "/chuyen-khoa#khoa-can-lam-sang"
+        }
+      ]
+    },
+    {
+      "label": "Tin tức & Thông báo",
+      "href": "/tin-tuc",
+      "kind": "primary",
+      "children": [
+        {
+          "label": "Tin bệnh viện",
+          "href": "/tin-tuc"
+        },
+        {
+          "label": "Thông báo chung",
+          "href": "/thong-bao"
+        },
+        {
+          "label": "Đấu thầu / chào giá / mua sắm",
+          "href": "/dau-thau-mua-sam"
+        },
+        {
+          "label": "Công khai tài chính",
+          "href": "/cong-khai"
+        },
+        {
+          "label": "Hoạt động đoàn thể",
+          "href": "/hoat-dong-doan-the"
+        }
+      ]
+    },
+    {
+      "label": "Thông tin thuốc",
+      "href": "/thong-tin-thuoc",
+      "kind": "primary",
+      "children": [
+        {
+          "label": "Cảnh báo thuốc",
+          "href": "/thong-tin-thuoc#canh-bao-thuoc"
+        },
+        {
+          "label": "Thu hồi thuốc",
+          "href": "/thong-tin-thuoc#thu-hoi-thuoc"
+        },
+        {
+          "label": "Bản tin thông tin thuốc",
+          "href": "/thong-tin-thuoc#ban-tin"
+        }
+      ]
+    },
+    {
+      "label": "Thư viện ảnh",
+      "href": "/thu-vien-anh",
+      "kind": "primary",
+      "children": [
+        {
+          "label": "Sự kiện nổi bật",
+          "href": "/thu-vien-anh#su-kien"
+        },
+        {
+          "label": "Hoạt động chuyên môn",
+          "href": "/thu-vien-anh#chuyen-mon"
+        },
+        {
+          "label": "Kỷ niệm và đoàn thể",
+          "href": "/thu-vien-anh#doan-the"
+        }
+      ]
+    },
+    {
+      "label": "Liên hệ",
+      "href": "/lien-he",
+      "kind": "primary"
+    }
+  ]
+}

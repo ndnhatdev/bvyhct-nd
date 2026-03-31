@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pages.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "legacyPages", "plannedDepartmentPages"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "legacyPages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "slug", "route", "legacyUrl", "pageKind", "status"],
+        "properties": {
+          "id": { "type": "integer" },
+          "title": { "type": "string" },
+          "slug": { "type": "string" },
+          "route": { "type": "string" },
+          "legacyUrl": { "type": "string" },
+          "legacyPath": { "type": "string" },
+          "pageKind": { "type": "string" },
+          "status": { "type": "string" },
+          "categories": { "type": "array" },
+          "featuredMediaId": { "type": ["integer", "null"] },
+          "featuredMedia": { "type": ["object", "null"] },
+          "contentHtml": { "type": "string" }
+        }
+      }
+    },
+    "plannedDepartmentPages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "slug", "route", "group", "pageKind", "status", "minimumContent"],
+        "properties": {
+          "title": { "type": "string" },
+          "slug": { "type": "string" },
+          "route": { "type": "string" },
+          "group": { "type": "string" },
+          "pageKind": { "type": "string" },
+          "status": { "type": "string" },
+          "minimumContent": { "type": "array" }
+        }
+      }
+    }
+  }
+}

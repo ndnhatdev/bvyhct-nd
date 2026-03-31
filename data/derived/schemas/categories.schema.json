@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "categories.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "legacyCategories", "contentTypeCounts", "contentTypeRoutes"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "legacyCategories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "slug", "count", "legacyLink", "mappedPrimaryType"],
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "count": { "type": "integer" },
+          "legacyLink": { "type": "string" },
+          "mappedPrimaryType": { "type": "string" },
+          "mappedPrimaryRoute": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "contentTypeCounts": { "type": "object" },
+    "contentTypeRoutes": { "type": "object" }
+  }
+}

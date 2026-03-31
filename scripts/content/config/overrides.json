@@ -1,0 +1,8 @@
+{
+  "contentTypeOverrides": {},
+  "pageRouteOverrides": {},
+  "notes": [
+    "Dùng file này cho mọi ngoại lệ phân loại hoặc route khi raw crawl không đủ rõ.",
+    "Giữ overrides tách khỏi generator để có thể regenerate data/derived mà không mất chỉnh tay."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "./schemas/site-config.schema.json",
+  "schemaVersion": 1,
+  "generatedAt": "2026-03-31T18:33:52+00:00",
+  "site": {
+    "name": "Bệnh viện Y học Cổ truyền Nam Định",
+    "baseUrl": "https://benhvienyhoccotruyennd.com",
+    "language": "vi-VN",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "organizationType": "MedicalOrganization",
+    "medicalSpecialty": "Y học cổ truyền"
+  },
+  "repoRoles": {
+    "docs": "authoritative product decision layer",
+    "template": "Medipro reference only",
+    "rawSource": "benhvienyhoccotruyennd.com",
+    "futureApp": "apps/web",
+    "applicationContentLayer": "data/derived"
+  },
+  "docsAuthority": {
+    "officialDocs": [
+      "docs/01-*",
+      "docs/02-*",
+      "docs/03-*",
+      "docs/04-*",
+      "docs/05-*",
+      "docs/06-*",
+      "docs/07-*",
+      "docs/08-*",
+      "docs/09-*"
+    ],
+    "checklist": "docs/10-checklist-hoan-thanh-du-an.md",
+    "implementationBaseline": "docs/11-baseline-thuc-thi-2-1-den-2-4.md"
+  },
+  "renderingPolicy": {
+    "runtimeReadsRawCrawl": false,
+    "runtimeReadsDerivedData": true,
+    "appScaffolded": false
+  },
+  "homepageRule": {
+    "cardStyle": "flat-card",
+    "cardRadius": 0,
+    "cardShadow": "none",
+    "heroAboutImageCrop": "pill-allowed"
+  },
+  "contentTypeRoutes": {
+    "Post": "/tin-tuc",
+    "Notice": "/thong-bao",
+    "ProcurementNotice": "/dau-thau-mua-sam",
+    "PublicDisclosure": "/cong-khai",
+    "DrugSafetyPost": "/thong-tin-thuoc",
+    "ActivityPost": "/hoat-dong-doan-the",
+    "Gallery": "/thu-vien-anh",
+    "Page": "/gioi-thieu"
+  },
+  "contentTypeCounts": {
+    "PublicDisclosure": 75,
+    "ProcurementNotice": 127,
+    "ActivityPost": 8,
+    "Notice": 12,
+    "Post": 21,
+    "Gallery": 10,
+    "DrugSafetyPost": 18
+  }
+}

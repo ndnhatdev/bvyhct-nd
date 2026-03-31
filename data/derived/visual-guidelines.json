@@ -1,0 +1,144 @@
+{
+  "$schema": "./schemas/visual-guidelines.schema.json",
+  "schemaVersion": 1,
+  "brandDirection": {
+    "tone": [
+      "chuẩn bệnh viện",
+      "tin cậy",
+      "mang chiều sâu văn hóa",
+      "Đông y Việt Nam",
+      "hiện đại nhưng không lạnh",
+      "trang trọng nhưng không hành chính khô cứng"
+    ],
+    "mustAvoid": [
+      "ảnh stock doctor quốc tế",
+      "testimonial giả",
+      "icon generic clinic không khớp nội dung",
+      "CTA Book Appointment nếu chưa có flow thật",
+      "card bo góc mềm + shadow dày kiểu template demo"
+    ]
+  },
+  "palette": {
+    "primary": "#123C36",
+    "secondaryBackground": "#F7F1E8",
+    "accentCopper": "#B7793E",
+    "accentWarm": "#C65D3A",
+    "lotusMuted": "#D9A7A0",
+    "textPrimary": "#1B1B1B",
+    "borderMuted": "#DCCFBE",
+    "surfaceWhite": "#FFFFFF"
+  },
+  "typography": {
+    "body": {
+      "family": "Be Vietnam Pro",
+      "fallback": [
+        "Figtree",
+        "Arial",
+        "sans-serif"
+      ],
+      "usage": "body, UI, navigation, card content"
+    },
+    "display": {
+      "family": "Cormorant Garamond",
+      "fallback": [
+        "Times New Roman",
+        "serif"
+      ],
+      "usage": "hero title, section accent title, heritage emphasis only"
+    },
+    "transitionBaseline": {
+      "family": "Figtree",
+      "usage": "acceptable implementation fallback before final font delivery"
+    }
+  },
+  "cardSystem": {
+    "homepage": {
+      "style": "flat-card",
+      "borderRadius": 0,
+      "shadow": "none",
+      "notes": "hero/about image crops are exempt from card radius rule"
+    }
+  },
+  "imageRules": {
+    "hero": {
+      "crop": "pill",
+      "shadow": "none-or-very-light"
+    },
+    "about": {
+      "crop": "pill-and-soft-large",
+      "shadow": "none-or-very-light"
+    },
+    "newsCard": {
+      "crop": "square-or-straight-edge",
+      "shadow": "none"
+    },
+    "contact": {
+      "crop": "soft-large-or-cover",
+      "shadow": "none"
+    }
+  },
+  "iconSystem": {
+    "style": "line-or-light-duotone",
+    "stroke": "consistent-medium",
+    "sets": [
+      "kim cham",
+      "xoa bop bam huyet",
+      "duoc lieu",
+      "sac thuoc",
+      "kham benh",
+      "dieu tri",
+      "phuc hoi chuc nang",
+      "noi tru",
+      "ngoai tru",
+      "thong tin thuoc",
+      "cong khai tai chinh",
+      "thu vien anh",
+      "hotline",
+      "lien he"
+    ],
+    "motifVocabulary": [
+      "kim cham",
+      "la thao duoc",
+      "bat thuoc",
+      "hoa sen toi gian",
+      "am duong net manh",
+      "ban tay bam huyet"
+    ]
+  },
+  "motifSystem": {
+    "required": [
+      "trong-dong-full",
+      "trong-dong-quarter",
+      "trong-dong-ring-thin",
+      "lotus-petal-curve",
+      "lotus-line-art",
+      "lotus-soft-watermark",
+      "am-duong-minimal",
+      "am-duong-ring",
+      "herb-line-pattern",
+      "serpentine-medical-seal"
+    ],
+    "usage": {
+      "hero": [
+        "trong-dong-quarter",
+        "lotus-line-art"
+      ],
+      "about": [
+        "trong-dong-ring-thin",
+        "lotus-soft-watermark"
+      ],
+      "process": [
+        "am-duong-minimal",
+        "am-duong-ring"
+      ],
+      "faq": [
+        "lotus-soft-watermark",
+        "herb-line-pattern"
+      ],
+      "contact": [
+        "lotus-line-art",
+        "serpentine-medical-seal"
+      ]
+    }
+  }
+}

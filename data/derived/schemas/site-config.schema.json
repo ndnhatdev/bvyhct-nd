@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "site-config.schema.json",
+  "type": "object",
+  "required": [
+    "$schema",
+    "schemaVersion",
+    "generatedAt",
+    "site",
+    "repoRoles",
+    "docsAuthority",
+    "renderingPolicy",
+    "homepageRule",
+    "contentTypeRoutes",
+    "contentTypeCounts"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "site": { "type": "object" },
+    "repoRoles": { "type": "object" },
+    "docsAuthority": { "type": "object" },
+    "renderingPolicy": { "type": "object" },
+    "homepageRule": { "type": "object" },
+    "contentTypeRoutes": { "type": "object" },
+    "contentTypeCounts": { "type": "object" }
+  }
+}

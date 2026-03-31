@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "media-manifest.schema.json",
+  "type": "object",
+  "required": ["$schema", "schemaVersion", "generatedAt", "counts", "items"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer" },
+    "generatedAt": { "type": "string" },
+    "counts": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "sourceUrl", "mediaType", "mimeType", "assetKind"],
+        "properties": {
+          "id": { "type": "integer" },
+          "slug": { "type": ["string", "null"] },
+          "title": { "type": ["string", "null"] },
+          "sourceUrl": { "type": "string" },
+          "legacyAttachmentUrl": { "type": ["string", "null"] },
+          "localRelativePath": { "type": ["string", "null"] },
+          "mediaType": { "type": "string" },
+          "mimeType": { "type": "string" },
+          "assetKind": { "type": "string" },
+          "postParent": { "type": ["integer", "null"] },
+          "altText": { "type": ["string", "null"] },
+          "filesize": { "type": ["integer", "null"] },
+          "width": { "type": ["integer", "null"] },
+          "height": { "type": ["integer", "null"] }
+        }
+      }
+    }
+  }
+}
