@@ -1,0 +1,70 @@
+/*
+ * Homepage audit overrides
+ * Goal: keep the Medipro structure, but flatten cards:
+ * - no rounded corners
+ * - no card shadows
+ * - keep hero/about pill images untouched
+ */
+
+.elementor-page-6 .elementor-element.elementor-element-e4dcf89,
+.elementor-page-6 .elementor-element.elementor-element-6038f80,
+.elementor-page-6 .elementor-element.elementor-element-4cf7712,
+.elementor-page-6 .elementor-element.elementor-element-0c1fc28,
+.elementor-page-6 .elementor-element.elementor-element-c38ab16,
+.elementor-page-6 .elementor-element.elementor-element-68cbe2b,
+.elementor-page-6 .elementor-element.elementor-element-ee78260,
+.elementor-page-6 .services-box .elementskit-infobox,
+.elementor-page-6 .patients-say-testimonial .elementskit-single-testimonial-slider,
+.elementor-page-6 .patients-say-testimonial .elementskit-testimonial_card,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-entry-header,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-entry-thumb,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-post-body,
+.elementor-page-6 .elementskit-accordion .elementskit-card,
+.elementor-page-6 .elementskit-accordion .elementskit-card-header,
+.elementor-page-6 .elementskit-accordion .elementskit-btn-link,
+.elementor-page-6 .elementskit-accordion .elementskit-card-body,
+.elementor-page-6 .elementskit-accordion .collapse {
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.elementor-page-6 .services-box .elementskit-infobox::before,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-entry-header a,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-entry-thumb,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card .elementskit-entry-header img {
+	border-radius: 0 !important;
+	box-shadow: none !important;
+}
+
+.elementor-page-6 .services-box .elementskit-infobox,
+.elementor-page-6 .patients-say-testimonial .elementskit-single-testimonial-slider,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card,
+.elementor-page-6 .elementskit-accordion .elementskit-card,
+.elementor-page-6 .elementor-element.elementor-element-e4dcf89,
+.elementor-page-6 .elementor-element.elementor-element-6038f80,
+.elementor-page-6 .elementor-element.elementor-element-4cf7712,
+.elementor-page-6 .elementor-element.elementor-element-0c1fc28,
+.elementor-page-6 .elementor-element.elementor-element-c38ab16,
+.elementor-page-6 .elementor-element.elementor-element-68cbe2b,
+.elementor-page-6 .elementor-element.elementor-element-ee78260 {
+	border: 1px solid rgba(15, 46, 59, 0.12);
+}
+
+.elementor-page-6 .elementor-element.elementor-element-e4dcf89,
+.elementor-page-6 .elementor-element.elementor-element-6038f80,
+.elementor-page-6 .elementor-element.elementor-element-4cf7712 {
+	overflow: hidden;
+}
+
+.elementor-page-6 .patients-say-testimonial .elementskit-single-testimonial-slider,
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card,
+.elementor-page-6 .elementskit-accordion .elementskit-card {
+	background-image: none;
+}
+
+.elementor-page-6 .our-blog-articles .elementskit-post-image-card:hover,
+.elementor-page-6 .patients-say-testimonial .elementskit-single-testimonial-slider:hover,
+.elementor-page-6 .services-box .elementskit-infobox:hover {
+	box-shadow: none !important;
+}
