@@ -29,6 +29,8 @@ Các tài liệu `01` đến `09` trong `docs/` là nguồn quyết định chí
 
 `docs/10-checklist-hoan-thanh-du-an.md` tiếp tục là checklist thực thi. Tài liệu này (`11`) là lớp chốt baseline để biến checklist `2.1` đến `2.4` thành artefact vận hành được.
 
+Trong giai đoạn build UI, tài liệu này cũng là outline homepage mở rộng chính thức để đối chiếu với `homepage.json` và `navigation.json`.
+
 ## 3. Kết luận 2.1 đã khóa
 
 ### 3.1 Rule homepage cuối
@@ -114,7 +116,36 @@ Baseline page cần có trong lớp dữ liệu:
 - page thật từ dữ liệu cũ: `Lời giới thiệu`, `Lịch sử hình thành và phát triển`, `Những phần thưởng cao quý`, `Cơ cấu tổ chức của bệnh viện`
 - landing page tối thiểu phải dựng: `Ban giám đốc`, `Phòng Tài chính – Kế toán`, `Phòng Kế hoạch Tổng hợp`, `Phòng Điều dưỡng`, `Phòng Hành chính – Tổ chức`, `Khoa Nội`, `Khoa Ngoại`, `Khoa Nhi – Thận`, `Khoa Châm cứu`, `Khoa Phụ`, `Khoa Phục hồi chức năng`
 
-### 4.5 Redirect baseline
+### 4.5 Section nào feed được ngay, section nào phải curated
+
+#### Feed được ngay từ `data/derived`
+
+- `quick-links`
+- `about`
+- `departments`
+- `news-hub`
+- `gallery`
+- `contact`
+
+#### Phải curated / biên tập thêm
+
+- `hero`
+- `process` / `Quy trình khám chữa bệnh`
+- `patient-guide` / FAQ
+
+Lý do: các section này cần câu chữ sản phẩm, cấu trúc UX và thứ tự trình bày mới; raw crawl không đủ để đổ thẳng mà vẫn sạch.
+
+### 4.6 Xác nhận chưa mở section `Bài thuốc` riêng
+
+Giai đoạn này **không mở section `Bài thuốc` riêng**.
+
+Lý do:
+
+- raw source hiện chỉ xác nhận nhóm `Thông tin thuốc`,
+- chưa có kho nội dung chuyên môn đủ dày và taxonomy riêng ổn định cho `Bài thuốc`,
+- mở sớm sẽ làm IA phình ra trước khi có data thật.
+
+### 4.7 Redirect baseline
 
 Redirect `301` là bắt buộc cho:
 
@@ -163,6 +194,13 @@ Schema baseline nằm tại:
 
 - Generator dữ liệu: `../scripts/content/generate-derived-data.py`
 - Boundary check app/runtime: `../scripts/content/check-app-data-boundary.py`
+- Manual override file: `../scripts/content/config/overrides.json`
+
+### 5.4 Boundary report
+
+Kết quả kiểm tra boundary hiện tại được ghi tại:
+
+- `../data/derived/_reports/app-data-boundary.json`
 
 ## 6. Kết luận 2.4 đã chốt
 
@@ -193,6 +231,7 @@ Nội dung đã khóa gồm:
 - `apps/web/` chưa được scaffold ở giai đoạn này.
 - `data/derived/` là lớp được tạo mới để khóa data contract cho app tương lai.
 - boundary check được thêm để đảm bảo app tương lai không đọc trực tiếp raw crawl.
+- các ngoại lệ phân loại/route về sau phải đi qua `scripts/content/config/overrides.json`, không sửa tay JSON đã generate.
 
 ## 8. Kết luận
 

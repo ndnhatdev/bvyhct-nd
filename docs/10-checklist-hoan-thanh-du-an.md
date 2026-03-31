@@ -8,45 +8,45 @@ Checklist này dùng như danh sách thực thi cuối để hoàn thành dự �
 
 ## 2.1 Chốt tài liệu
 
-- [ ] Xác nhận bộ docs `01` đến `09` là nguồn quyết định chính thức
-- [ ] Xác nhận tài liệu `11` là outline homepage mở rộng chính thức cho giai đoạn build UI
-- [ ] Chốt rule cuối cho homepage: `flat card`, không bo góc card, không shadow card
-- [ ] Chốt IA mới theo tài liệu `02`
-- [ ] Chốt vai trò repo: `docs/`, `template/`, `benhvienyhoccotruyennd.com/`, `apps/web/`, `data/derived/`
+- [x] Xác nhận bộ docs `01` đến `09` là nguồn quyết định chính thức
+- [x] Xác nhận tài liệu `11` là outline homepage mở rộng chính thức cho giai đoạn build UI
+- [x] Chốt rule cuối cho homepage: `flat card`, không bo góc card, không shadow card
+- [x] Chốt IA mới theo tài liệu `02`
+- [x] Chốt vai trò repo: `docs/`, `template/`, `benhvienyhoccotruyennd.com/`, `apps/web/`, `data/derived/`
 
 ## 2.2 Chốt dữ liệu
 
-- [ ] Xác nhận lại `benhvienyhoccotruyennd.com/` là raw source chính thức
-- [ ] Phân loại toàn bộ content từ `content-items.jsonl`
-- [ ] Phân loại toàn bộ media từ `media-items.jsonl`
-- [ ] Xác nhận section nào `feed được ngay` và section nào `phải curated` theo tài liệu `11`
-- [ ] Xác nhận chưa mở section `Bài thuốc` riêng nếu chưa có kho nội dung chuyên môn đủ dày
-- [ ] Tạo mapping category cũ sang content type mới
-- [ ] Lập danh sách trang tĩnh phải dựng thật
-- [ ] Lập danh sách slug cũ cần redirect
+- [x] Xác nhận lại `benhvienyhoccotruyennd.com/` là raw source chính thức
+- [x] Phân loại toàn bộ content từ `content-items.jsonl`
+- [x] Phân loại toàn bộ media từ `media-items.jsonl`
+- [x] Xác nhận section nào `feed được ngay` và section nào `phải curated` theo tài liệu `11`
+- [x] Xác nhận chưa mở section `Bài thuốc` riêng nếu chưa có kho nội dung chuyên môn đủ dày
+- [x] Tạo mapping category cũ sang content type mới
+- [x] Lập danh sách trang tĩnh phải dựng thật
+- [x] Lập danh sách slug cũ cần redirect
 
 ## 2.3 Tạo lớp dữ liệu cho app
 
-- [ ] Thiết kế schema cho `data/derived/site-config.json`
-- [ ] Thiết kế schema cho `data/derived/navigation.json`
-- [ ] Thiết kế schema cho `data/derived/homepage.json`
-- [ ] Thiết kế schema cho `data/derived/pages.json`
-- [ ] Thiết kế schema cho `data/derived/posts.json`
-- [ ] Thiết kế schema cho `data/derived/categories.json`
-- [ ] Thiết kế schema cho `data/derived/redirects.json`
-- [ ] Viết script sinh `data/derived` từ raw crawl
-- [ ] Kiểm tra app chỉ đọc dữ liệu từ `data/derived`
+- [x] Thiết kế schema cho `data/derived/site-config.json`
+- [x] Thiết kế schema cho `data/derived/navigation.json`
+- [x] Thiết kế schema cho `data/derived/homepage.json`
+- [x] Thiết kế schema cho `data/derived/pages.json`
+- [x] Thiết kế schema cho `data/derived/posts.json`
+- [x] Thiết kế schema cho `data/derived/categories.json`
+- [x] Thiết kế schema cho `data/derived/redirects.json`
+- [x] Viết script sinh `data/derived` từ raw crawl
+- [x] Kiểm tra app chỉ đọc dữ liệu từ `data/derived`
 
 ## 2.4 Chốt asset và visual
 
-- [ ] Shortlist ảnh thật cho hero
-- [ ] Shortlist ảnh thật cho about
-- [ ] Shortlist ảnh thật cho news
-- [ ] Shortlist ảnh thật cho contact
-- [ ] Thiết kế bộ icon cổ truyền/y tế phù hợp nội dung thật
-- [ ] Thiết kế bộ motif `trống đồng`, `sen`, `âm dương`, `thảo dược`
-- [ ] Chốt palette màu cuối
-- [ ] Chốt typography cuối
+- [x] Shortlist ảnh thật cho hero
+- [x] Shortlist ảnh thật cho about
+- [x] Shortlist ảnh thật cho news
+- [x] Shortlist ảnh thật cho contact
+- [x] Thiết kế bộ icon cổ truyền/y tế phù hợp nội dung thật
+- [x] Thiết kế bộ motif `trống đồng`, `sen`, `âm dương`, `thảo dược`
+- [x] Chốt palette màu cuối
+- [x] Chốt typography cuối
 
 ## 2.5 Scaffold app mới
 
