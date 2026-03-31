@@ -30,6 +30,10 @@ Bộ tài liệu này chốt đầu bài cho dự án xây dựng lại website 
   Audit chéo bộ tài liệu, chỉ ra các nhóm lệch chính và chốt cách chuẩn hóa để docs khớp nhau.
 - [10-checklist-hoan-thanh-du-an.md](D:/projects/internal/bvyhct-nd/docs/10-checklist-hoan-thanh-du-an.md)
   Checklist tổng để hoàn thành dự án từ dữ liệu, source tree, app mới, SEO, migrate nội dung đến QA và launch.
+- [11-baseline-thuc-thi-2-1-den-2-4.md](D:/projects/internal/bvyhct-nd/docs/11-baseline-thuc-thi-2-1-den-2-4.md)
+  Chuyển checklist `2.1` đến `2.4` thành baseline thực thi thật: khóa authority docs, IA, repo roles, schema `data/derived`, script sinh dữ liệu và visual foundation.
+- [11-mo-rong-outline-section-homepage.md](D:/projects/internal/bvyhct-nd/docs/11-mo-rong-outline-section-homepage.md)
+  Phân tích khả năng bổ sung thêm section từ dữ liệu crawl hiện có, chốt section nào làm ngay được, section nào cần biên tập thêm, và outline homepage mở rộng lên `14` section.
 
 ## Dữ liệu nền đã có
 

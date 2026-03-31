@@ -9,6 +9,7 @@ Checklist này dùng như danh sách thực thi cuối để hoàn thành dự �
 ## 2.1 Chốt tài liệu
 
 - [ ] Xác nhận bộ docs `01` đến `09` là nguồn quyết định chính thức
+- [ ] Xác nhận tài liệu `11` là outline homepage mở rộng chính thức cho giai đoạn build UI
 - [ ] Chốt rule cuối cho homepage: `flat card`, không bo góc card, không shadow card
 - [ ] Chốt IA mới theo tài liệu `02`
 - [ ] Chốt vai trò repo: `docs/`, `template/`, `benhvienyhoccotruyennd.com/`, `apps/web/`, `data/derived/`
@@ -18,6 +19,8 @@ Checklist này dùng như danh sách thực thi cuối để hoàn thành dự �
 - [ ] Xác nhận lại `benhvienyhoccotruyennd.com/` là raw source chính thức
 - [ ] Phân loại toàn bộ content từ `content-items.jsonl`
 - [ ] Phân loại toàn bộ media từ `media-items.jsonl`
+- [ ] Xác nhận section nào `feed được ngay` và section nào `phải curated` theo tài liệu `11`
+- [ ] Xác nhận chưa mở section `Bài thuốc` riêng nếu chưa có kho nội dung chuyên môn đủ dày
 - [ ] Tạo mapping category cũ sang content type mới
 - [ ] Lập danh sách trang tĩnh phải dựng thật
 - [ ] Lập danh sách slug cũ cần redirect
@@ -76,7 +79,12 @@ Checklist này dùng như danh sách thực thi cuối để hoàn thành dự �
 
 - [ ] Dựng header
 - [ ] Dựng footer
-- [ ] Dựng homepage theo mapping mới
+- [ ] Dựng homepage theo mapping mới và outline mở rộng `14` section
+- [ ] Dựng section `Mốc son - phần thưởng cao quý`
+- [ ] Dựng section `Phương pháp điều trị YHCT nổi bật`
+- [ ] Dựng section `Hướng dẫn người bệnh / danh mục giá`
+- [ ] Dựng section `Thông tin thuốc / cảnh báo thuốc`
+- [ ] Dựng section `Thư viện ảnh hoạt động`
 - [ ] Dựng trang giới thiệu
 - [ ] Dựng listing `tin tức`
 - [ ] Dựng listing `thông báo`
