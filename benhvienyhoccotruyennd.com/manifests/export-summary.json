@@ -1,0 +1,22 @@
+{
+  "base_url": "https://benhvienyhoccotruyennd.com",
+  "site_name": "Bệnh Viện Y Học Cổ Truyền Nam Định",
+  "exported_at": "2026-03-31T17:11:17.368257+00:00",
+  "endpoint_counts": {
+    "posts": 275,
+    "pages": 3,
+    "media": 987,
+    "categories": 6,
+    "tags": 15,
+    "users": 1,
+    "blocks": 0
+  },
+  "public_url_count": 288,
+  "html_page_count": 288,
+  "asset_url_count": 2079,
+  "asset_status_counts": {
+    "downloaded": 2078,
+    "skipped": 1
+  },
+  "output_dir": "D:\\projects\\internal\\bvyhct-nd\\site_exports\\benhvienyhoccotruyennd.com"
+}

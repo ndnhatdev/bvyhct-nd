@@ -1,0 +1,662 @@
+[
+  {
+    "id": 128,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/benh-vien-4-0/",
+    "name": "Bệnh viện 4.0",
+    "slug": "benh-vien-4-0",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/128",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=128"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 79,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/benh-vien-da-khoa-truc-ninh/",
+    "name": "Bệnh Viện Đa Khoa Trực Ninh",
+    "slug": "benh-vien-da-khoa-truc-ninh",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/79",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=79"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/benh-vien-my-loc/",
+    "name": "bệnh viện mỹ lộc",
+    "slug": "benh-vien-my-loc",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/131",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=131"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/benh-vien-truc-ninh/",
+    "name": "Bệnh Viện Trực Ninh",
+    "slug": "benh-vien-truc-ninh",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/77",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=77"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/brooklyn/",
+    "name": "brooklyn",
+    "slug": "brooklyn",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/18",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=18"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 127,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/cach-mang-cong-nghiep-4-0/",
+    "name": "Cách mạng công nghiệp 4.0",
+    "slug": "cach-mang-cong-nghiep-4-0",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/127",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=127"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/chay-than-nhan-tao/",
+    "name": "chạy thận nhân tạo",
+    "slug": "chay-than-nhan-tao",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/133",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=133"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/fashion/",
+    "name": "fashion",
+    "slug": "fashion",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/19",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=19"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 78,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/huyen-truc-ninh/",
+    "name": "Huyện Trực Ninh",
+    "slug": "huyen-truc-ninh",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/78",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=78"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/my-loc/",
+    "name": "mỹ lộc",
+    "slug": "my-loc",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/130",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=130"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/style-2/",
+    "name": "style",
+    "slug": "style-2",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/20",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=20"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/tinh-nam-dinh/",
+    "name": "Tỉnh Nam Định",
+    "slug": "tinh-nam-dinh",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/80",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=80"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/trung-tam-y-te-huyen-my-loc/",
+    "name": "Trung tâm y tế huyện mỹ lộc",
+    "slug": "trung-tam-y-te-huyen-my-loc",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/129",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=129"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/women-3/",
+    "name": "women",
+    "slug": "women-3",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/21",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=21"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "count": 0,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/tag/y-te-my-loc/",
+    "name": "y tế mỹ lộc",
+    "slug": "y-te-my-loc",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags/132",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?tags=132"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

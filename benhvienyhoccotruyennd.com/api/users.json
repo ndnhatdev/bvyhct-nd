@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "name": "admin",
+    "url": "",
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/author/admin/",
+    "slug": "admin",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/7a574b86ad4b302f65fa5aad20e5d70e75485a42e48ec0e9d00aaa5814ea85a6?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/7a574b86ad4b302f65fa5aad20e5d70e75485a42e48ec0e9d00aaa5814ea85a6?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/7a574b86ad4b302f65fa5aad20e5d70e75485a42e48ec0e9d00aaa5814ea85a6?s=96&d=mm&r=g"
+    },
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/users/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": 135,
+    "count": 1,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/co-cau-to-chuc/",
+    "name": "Cơ cấu - Tổ chức",
+    "slug": "co-cau-to-chuc",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/135",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=135"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 134,
+    "count": 3,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/gioi-thieu/",
+    "name": "Giới thiệu",
+    "slug": "gioi-thieu",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/134",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=134"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "count": 10,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/hinh-anh/",
+    "name": "Hình ảnh",
+    "slug": "hinh-anh",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/137",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=137"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "count": 17,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/hoat-dong/",
+    "name": "Hoạt động",
+    "slug": "hoat-dong",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/136",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=136"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 138,
+    "count": 18,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/thong-tin-thuoc/",
+    "name": "Thông tin thuốc",
+    "slug": "thong-tin-thuoc",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/138",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=138"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "count": 248,
+    "description": "",
+    "link": "https://benhvienyhoccotruyennd.com/category/tin-tuc/",
+    "name": "Tin tức",
+    "slug": "tin-tuc",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://benhvienyhoccotruyennd.com/wp-json/wp/v2/posts?categories=1"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
