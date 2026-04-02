@@ -1,6 +1,12 @@
 'use client';
 
 import { useEffect } from 'react';
+import { usePathname } from 'next/navigation';
+
+type SplitResult = {
+  chars: HTMLSpanElement[];
+  revert: () => void;
+};
 
 function revealHiddenContent() {
   if (typeof document === 'undefined') return;
@@ -20,32 +26,71 @@ function revealHiddenContent() {
       element.style.opacity = '1';
       element.style.visibility = 'visible';
       element.style.transform = 'none';
+      element.style.animation = 'none';
     });
 }
 
-export function ScrollAnimations() {
-  useEffect(() => {
-    const safeMode = true;
+function splitHeadingToChars(element: HTMLElement): SplitResult | null {
+  const text = element.textContent;
+  if (!text || !text.trim()) return null;
 
-    if (safeMode) {
-      revealHiddenContent();
+  const originalHtml = element.innerHTML;
+  const fragment = document.createDocumentFragment();
+  const chars: HTMLSpanElement[] = [];
+
+  text.split(/(\s+)/).forEach((segment) => {
+    if (!segment) return;
+
+    if (/^\s+$/.test(segment)) {
+      fragment.append(document.createTextNode(segment));
       return;
     }
+
+    const word = document.createElement('span');
+    word.className = 'split-word';
+
+    Array.from(segment).forEach((character) => {
+      const span = document.createElement('span');
+      span.className = 'split-char';
+      span.textContent = character;
+      chars.push(span);
+      word.append(span);
+    });
+
+    fragment.append(word);
+  });
+
+  element.innerHTML = '';
+  element.append(fragment);
+
+  return {
+    chars,
+    revert: () => {
+      element.innerHTML = originalHtml;
+    },
+  };
+}
+
+export function ScrollAnimations() {
+  const pathname = usePathname();
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       revealHiddenContent();
       return;
     }
 
-    // Safety net: if GSAP fails to reveal elements after 3s, force them visible
-    const safetyTimer = setTimeout(() => {
-      revealHiddenContent();
-    }, 3000);
-
     let killed = false;
-    const allTriggers: { kill: () => void }[] = [];
+    const allTriggers: Array<{ kill: () => void }> = [];
+    const revertFns: Array<() => void> = [];
 
-    (async () => {
+    const safetyTimer = window.setTimeout(() => {
+      revealHiddenContent();
+    }, 2000);
+
+    void (async () => {
       try {
         const { gsap } = await import('gsap');
         const { ScrollTrigger } = await import('gsap/ScrollTrigger');
@@ -53,113 +98,126 @@ export function ScrollAnimations() {
 
         gsap.registerPlugin(ScrollTrigger);
 
-        if (!ScrollTrigger || typeof document === 'undefined') {
-          revealHiddenContent();
-          return;
-        }
+        document.querySelectorAll<HTMLElement>('.section-heading').forEach((block) => {
+          const eyebrow = block.querySelector<HTMLElement>('.section-heading__eyebrow');
+          const heading = block.querySelector<HTMLElement>('h2');
+          if (!eyebrow && !heading) return;
 
-      /* ─── 1. Section heading: eyebrow slides up first, h2 springs in ──
-         Matches Medipro at-animation-heading-style-3 (Back.easeOut per word)  */
-      document.querySelectorAll<HTMLElement>('.section-heading').forEach((block) => {
-        const eyebrow = block.querySelector<HTMLElement>('.section-heading__eyebrow');
-        const h2 = block.querySelector<HTMLElement>('h2');
-        if (!eyebrow && !h2) return;
-
-        const tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: block,
-            start: 'top 84%',
-            once: true,
-            toggleActions: 'play none none none',
-          },
-        });
-
-        if (eyebrow) {
-          gsap.set(eyebrow, { autoAlpha: 0, y: 10 });
-          tl.to(eyebrow, {
-            autoAlpha: 1,
-            y: 0,
-            duration: 0.45,
-            ease: 'power2.out',
+          const timeline = gsap.timeline({
+            scrollTrigger: {
+              trigger: block,
+              start: 'top 85%',
+              once: true,
+              toggleActions: 'play none none none',
+            },
           });
-        }
 
-        if (h2) {
-          gsap.set(h2, { autoAlpha: 0, y: 24 });
-          tl.to(
-            h2,
-            {
+          if (eyebrow) {
+            gsap.set(eyebrow, { autoAlpha: 0, y: 12 });
+            timeline.to(eyebrow, {
               autoAlpha: 1,
               y: 0,
-              duration: 0.85,
-              ease: 'back.out(1.6)',
-            },
-            eyebrow ? '-=0.15' : '0',
-          );
-        }
-
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        if ((tl as any).scrollTrigger) allTriggers.push((tl as any).scrollTrigger);
-      });
-
-      /* ─── 2. Image wipe reveal ─────────────────────────────────────────
-         Medipro at-animation-image-style-1:
-         Container slides from xPercent: -100, image counter-moves xPercent: +100
-         Creates the "curtain opens" reveal effect                         */
-      document.querySelectorAll<HTMLElement>('[data-reveal="image"]').forEach((container) => {
-        const imgs = container.querySelectorAll<HTMLImageElement>('img');
-
-        const tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: container,
-            start: 'top 82%',
-            once: true,
-            toggleActions: 'play none none none',
-          },
-        });
-
-        gsap.set(container, { autoAlpha: 0, xPercent: -8 });
-        tl.to(container, {
-          autoAlpha: 1,
-          xPercent: 0,
-          duration: 1,
-          ease: 'power2.out',
-        });
-
-        if (imgs.length > 0) {
-          gsap.set(imgs, { xPercent: 8, scale: 1.06 });
-          tl.to(
-            Array.from(imgs),
-            {
-              xPercent: 0,
-              scale: 1,
-              duration: 1,
+              duration: 0.45,
               ease: 'power2.out',
+            });
+          }
+
+          if (heading) {
+            const split = splitHeadingToChars(heading);
+
+            if (split && split.chars.length > 0) {
+              revertFns.push(split.revert);
+              gsap.set(split.chars, {
+                autoAlpha: 0,
+                x: 36,
+                y: 8,
+                rotateX: -70,
+                transformOrigin: '50% 50% -24px',
+              });
+              timeline.to(
+                split.chars,
+                {
+                  autoAlpha: 1,
+                  x: 0,
+                  y: 0,
+                  rotateX: 0,
+                  duration: 0.9,
+                  ease: 'back.out(1.6)',
+                  stagger: 0.02,
+                },
+                eyebrow ? '-=0.1' : '0',
+              );
+            } else {
+              gsap.set(heading, { autoAlpha: 0, y: 24 });
+              timeline.to(
+                heading,
+                {
+                  autoAlpha: 1,
+                  y: 0,
+                  duration: 0.85,
+                  ease: 'back.out(1.6)',
+                },
+                eyebrow ? '-=0.1' : '0',
+              );
+            }
+          }
+
+          const trigger = (timeline as { scrollTrigger?: { kill: () => void } }).scrollTrigger;
+          if (trigger) allTriggers.push(trigger);
+        });
+
+        document.querySelectorAll<HTMLElement>('[data-reveal="image"]').forEach((container) => {
+          const images = Array.from(container.querySelectorAll<HTMLImageElement>('img'));
+
+          const timeline = gsap.timeline({
+            scrollTrigger: {
+              trigger: container,
+              start: 'top 82%',
+              once: true,
+              toggleActions: 'play none none none',
             },
-            '<',
-          );
-        }
+          });
 
-        // eslint-disable-next-line @typescript-eslint/no-explicit-any
-        if ((tl as any).scrollTrigger) allTriggers.push((tl as any).scrollTrigger);
-      });
+          gsap.set(container, { autoAlpha: 1, xPercent: -100 });
+          timeline.to(container, {
+            xPercent: 0,
+            duration: 1,
+            ease: 'power2.out',
+          });
 
-      /* ─── 3. Card / grid stagger reveal ────────────────────────────────
-         Medipro services boxes: stagger fadeInUp with 100ms between cards  */
+          if (images.length > 0) {
+            gsap.set(images, { xPercent: 100, scale: 1.04 });
+            timeline.to(
+              images,
+              {
+                xPercent: 0,
+                scale: 1,
+                duration: 1,
+                ease: 'power2.out',
+              },
+              '<',
+            );
+          }
+
+          const trigger = (timeline as { scrollTrigger?: { kill: () => void } }).scrollTrigger;
+          if (trigger) allTriggers.push(trigger);
+        });
+
         document.querySelectorAll<HTMLElement>('[data-reveal-group]').forEach((group) => {
           const children = Array.from(group.children) as HTMLElement[];
           if (children.length === 0) return;
 
-          gsap.set(children, { autoAlpha: 0, y: 30 });
+          gsap.set(children, { autoAlpha: 0, y: 34 });
 
-          const st = ScrollTrigger.create({
+          const trigger = ScrollTrigger.create({
             trigger: group,
-            start: 'top 83%',
+            start: 'top 84%',
+            once: true,
             onEnter: (self) => {
               gsap.to(children, {
                 autoAlpha: 1,
                 y: 0,
-                duration: 0.65,
+                duration: 0.7,
                 stagger: 0.1,
                 ease: 'power2.out',
               });
@@ -167,21 +225,20 @@ export function ScrollAnimations() {
             },
           });
 
-          allTriggers.push(st);
+          allTriggers.push(trigger);
         });
 
-      /* ─── 4. Generic block reveal (CTA band, contact banner, etc.) ─────
-         Medipro general fadeInUp — Power2.out, no stagger                  */
         document
           .querySelectorAll<HTMLElement>('[data-reveal]:not([data-reveal="image"])')
-          .forEach((el) => {
-            gsap.set(el, { autoAlpha: 0, y: 20 });
+          .forEach((element) => {
+            gsap.set(element, { autoAlpha: 0, y: 24 });
 
-            const st = ScrollTrigger.create({
-              trigger: el,
+            const trigger = ScrollTrigger.create({
+              trigger: element,
               start: 'top 86%',
+              once: true,
               onEnter: (self) => {
-                gsap.to(el, {
+                gsap.to(element, {
                   autoAlpha: 1,
                   y: 0,
                   duration: 0.7,
@@ -191,42 +248,10 @@ export function ScrollAnimations() {
               },
             });
 
-            allTriggers.push(st);
+            allTriggers.push(trigger);
           });
 
-      /* ─── 5. Hero content reveal ───────────────────────────────────────
-         Hero section content fades in on page load                        */
-      // Hero content is handled by CSS keyframe animation in globals.css
-      // (heroFadeUp) — no GSAP dependency needed for initial reveal.
-
-      /* ─── 6. Counter animation ─────────────────────────────────────────
-         Animate numbers when they come into view                          */
-        document.querySelectorAll<HTMLElement>('[data-counter]').forEach((el) => {
-          const target = el.getAttribute('data-counter');
-          if (!target) return;
-
-          const st = ScrollTrigger.create({
-            trigger: el,
-            start: 'top 90%',
-            onEnter: (self) => {
-              gsap.to(el, {
-                innerText: target,
-                duration: 2,
-                snap: { innerText: 1 },
-                ease: 'power2.out',
-                onUpdate: function () {
-                  el.innerText = Math.ceil(parseFloat(this.targets()[0].innerText)).toLocaleString(
-                    'vi-VN',
-                  );
-                },
-              });
-              self.kill();
-            },
-          });
-
-          allTriggers.push(st);
-        });
-
+        window.clearTimeout(safetyTimer);
         ScrollTrigger.sort();
         ScrollTrigger.refresh();
       } catch (error) {
@@ -237,10 +262,12 @@ export function ScrollAnimations() {
 
     return () => {
       killed = true;
-      clearTimeout(safetyTimer);
-      allTriggers.forEach((t) => t.kill());
+      window.clearTimeout(safetyTimer);
+      allTriggers.forEach((trigger) => trigger.kill());
+      revertFns.forEach((revert) => revert());
+      revealHiddenContent();
     };
-  }, []);
+  }, [pathname]);
 
   return null;
 }

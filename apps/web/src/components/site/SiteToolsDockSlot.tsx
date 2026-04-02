@@ -8,7 +8,7 @@ const SiteToolsDock = dynamic(
 );
 
 export function SiteToolsDockSlot() {
-  if (process.env.NEXT_PUBLIC_ENABLE_SITE_TOOLS !== 'true') {
+  if (process.env.NEXT_PUBLIC_ENABLE_SITE_TOOLS === 'false') {
     return null;
   }
 

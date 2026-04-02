@@ -448,7 +448,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Truy cập nhanh</p>
             <h2>Điều hướng tới nhóm thông tin quan trọng</h2>
           </div>
-          <div className="quick-access-grid">
+          <div className="quick-access-grid" data-reveal-group="true">
             {quickLinks.map((item) => (
               <Link
                 className="quick-access-card"
@@ -468,7 +468,7 @@ export async function HomePageCore() {
 
       <section className="home-section home-section--muted">
         <div className="page-shell__inner about-collage">
-          <div className="about-collage__content">
+          <div className="about-collage__content" data-reveal="block">
             <div className="section-heading">
               <p className="section-heading__eyebrow">Giới thiệu bệnh viện</p>
               <h2>Giữ tinh hoa y học cổ truyền, phát triển trên nền tảng bệnh viện hiện đại</h2>
@@ -496,6 +496,7 @@ export async function HomePageCore() {
             {aboutImages.map((image, index) => (
               <div
                 className={`about-collage__image about-collage__image--${index + 1}`}
+                data-reveal="image"
                 key={image.slug}
                 style={{ position: 'relative' }}
               >
@@ -519,7 +520,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Mốc son</p>
             <h2>Phần thưởng cao quý và giá trị nền tảng</h2>
           </div>
-          <div className="feature-grid feature-grid--three">
+          <div className="feature-grid feature-grid--three" data-reveal-group="true">
             {milestoneCards.map((card) => (
               <Link className="feature-panel" href={card.href} key={card.href}>
                 <h3>{card.title}</h3>
@@ -536,7 +537,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Phương pháp điều trị nổi bật</p>
             <h2>Các nhóm điều trị y học cổ truyền được nhấn mạnh trên giao diện cốt lõi</h2>
           </div>
-          <div className="services-grid">
+          <div className="services-grid" data-reveal-group="true">
             {treatmentMethods.map((method) => (
               <Link className="service-card" href="/chuyen-khoa" key={method.title}>
                 <div className="service-card__media" style={{ inset: 0, position: 'absolute' }}>
@@ -569,7 +570,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Chuyên khoa & phòng ban</p>
             <h2>Cấu trúc đơn vị trọng tâm trong IA mới</h2>
           </div>
-          <div className="feature-grid feature-grid--three">
+          <div className="feature-grid feature-grid--three" data-reveal-group="true">
             {departments.map((department) => (
               <Link
                 className="feature-panel feature-panel--service"
@@ -589,14 +590,14 @@ export async function HomePageCore() {
 
       <section className="home-section home-section--deep cta-band">
         <div className="page-shell__inner cta-band__inner">
-          <div className="cta-band__content">
+          <div className="cta-band__content" data-reveal="block">
             <div className="cta-band__icon-shell">
               <FeatureIcon name="contact" />
             </div>
             <h2>Liên hệ và đặt lịch khám ngay hôm nay</h2>
             <p>Đội ngũ y bác sĩ sẵn sàng tiếp đón và hướng dẫn người bệnh trong giờ hành chính.</p>
           </div>
-          <div className="cta-band__actions">
+          <div className="cta-band__actions" data-reveal="block">
             <Link className="button-link button-link--light" href="/lien-he">
               Liên hệ ngay <span aria-hidden="true">→</span>
             </Link>
@@ -616,7 +617,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Quy trình khám chữa bệnh</p>
             <h2>Flow thông tin cốt lõi cho người bệnh</h2>
           </div>
-          <div className="process-grid">
+          <div className="process-grid" data-reveal-group="true">
             {processSteps.map((step, index) => (
               <article className="process-card" key={step}>
                 <span className="feature-icon-shell feature-icon-shell--light">
@@ -639,7 +640,7 @@ export async function HomePageCore() {
 
           <div className="guide-section">
             <div className="guide-section__content">
-              <div className="feature-grid feature-grid--two guide-section__cards">
+              <div className="feature-grid feature-grid--two guide-section__cards" data-reveal-group="true">
                 {guideCards.map((card) => (
                   <Link
                     className="feature-panel guide-section__card"
@@ -658,7 +659,11 @@ export async function HomePageCore() {
 
             <div className="guide-section__aside">
               <div className="guide-highlight">
-                <div className="guide-highlight__media" style={{ position: 'relative' }}>
+                <div
+                  className="guide-highlight__media"
+                  data-reveal="image"
+                  style={{ position: 'relative' }}
+                >
                   {contactImage ? (
                     <Image
                       alt={contactImage.title ?? 'Không gian bệnh viện'}
@@ -668,7 +673,7 @@ export async function HomePageCore() {
                     />
                   ) : null}
                 </div>
-                <div className="guide-highlight__card">
+                <div className="guide-highlight__card" data-reveal="block">
                   <p className="section-heading__eyebrow">Điểm nhấn</p>
                   <h3>Liên hệ nhanh và tra cứu thông tin công khai</h3>
                   <p>
@@ -688,7 +693,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Thông tin thuốc / cảnh báo thuốc</p>
             <h2>Nhóm nội dung cần truy cập nhanh khi tra cứu an toàn sử dụng thuốc</h2>
           </div>
-          <div className="feature-grid feature-grid--three">
+          <div className="feature-grid feature-grid--three" data-reveal-group="true">
             {thongTinThuoc.slice(0, 3).map((item) => (
               <Link className="feature-panel" href={item.route} key={item.route}>
                 <span className="feature-icon-shell">
@@ -719,7 +724,7 @@ export async function HomePageCore() {
               <h2>Block tin đa nguồn theo IA mới</h2>
             </div>
           </div>
-          <div className="news-hub__grid page-shell__inner">
+          <div className="news-hub__grid page-shell__inner" data-reveal-group="true">
             {featuredNewsColumns.map((column) => (
               <section className="news-column" key={column.href}>
                 <div className="news-column__header">
@@ -746,7 +751,9 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Thư viện ảnh hoạt động</p>
             <h2>Ảnh thật của bệnh viện cho block hoạt động và nhận diện thương hiệu</h2>
           </div>
-          <GallerySlider items={galleryItems} />
+          <div data-reveal="block">
+            <GallerySlider items={galleryItems} />
+          </div>
         </div>
       </section>
 
@@ -756,7 +763,7 @@ export async function HomePageCore() {
             <p className="section-heading__eyebrow">Câu hỏi thường gặp</p>
             <h2>Những thông tin người bệnh cần biết trước khi đến khám</h2>
           </div>
-          <div className="faq-section__list">
+          <div className="faq-section__list" data-reveal-group="true">
             {faqItems.map((item) => (
               <details className="faq-item" key={item.question}>
                 <summary>{item.question}</summary>
@@ -786,7 +793,7 @@ export async function HomePageCore() {
             </p>
           </div>
 
-          <div className="contact-section__grid">
+          <div className="contact-section__grid" data-reveal-group="true">
             <div className="contact-section__form">
               <ContactForm />
             </div>
@@ -796,7 +803,7 @@ export async function HomePageCore() {
             </div>
           </div>
 
-          <div className="contact-banner__actions">
+          <div className="contact-banner__actions" data-reveal="block">
             <Link className="button-link button-link--light" href="/lien-he">
               Xem thông tin liên hệ đầy đủ <span aria-hidden="true">→</span>
             </Link>

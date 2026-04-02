@@ -136,6 +136,11 @@ export default async function RootLayout({ children }: RootLayoutProps) {
         <Script id="dom-sanitizer" strategy="beforeInteractive">
           {DOM_SANITIZER_SCRIPT}
         </Script>
+        <Script
+          src="https://cdn.redai.vn/live-chat/v1/redai-chat-widget-shadow.js"
+          data-key="redai_eyJpdiI6ImQ1MWI1OWFiMTc5ZDNhN2NjNmFiYTQwNTk2NDRjOTZmIiwiYXV0aFRhZyI6ImVjY2IwZWFlMWQ4YTY5MTNmOTRkYjRmYTFhYTVkMGRhIiwiZW5jcnlwdGVkIjoiNjRjM2FlNGJkYjc4OTJkM2Q0ZTAxOWMzMzllMjhlMTQwZWUyM2U5YThiZjAxMDg3MzRhODM5MTU4YjBlYmUxNGU5NjE5MmFmMjdjZmFhYjdiMWM1YWY1MGFmMGYyODg4OGU1ODcyODg0MTIyMjYzY2ZmYTI5ZTc2Njk4MDdlMDg1YmI1NjRhMDQxZWM1OTBlYTFjNDU5ZWM4MzgyYjc3MDBkNTQyZjcwYjJlNDViY2ZjZjUxNTI3ZWI4MTY5ZDYxMzkwM2VlYTNmMDI4MjQ1OWJmODY1M2Y2OWNjNzI2MWRjNmZhNjhiZjdmMjE5NWVkYzBjYWQ5MzA0ZDgxMzZlNTAwYjNhNjRjMmZiYTFmOTE3N2EzM2Q2MmIxNDc2YmVmYjdiMWQwYWMwZjg2ZDc0ODJlZDljMzhmOGExOWE1ODljODVjYmJlY2ZkNTNjZGQxNGQ2YmY3NjM3ZTlkODdlNzEzMzM3MWIwMThjMjEyZTc5NjkzYzRmNzA0NzczMjQ2ZmUifQ=="
+          strategy="afterInteractive"
+        />
         <StructuredData data={organizationJsonLd} id="organization-jsonld" />
         {children}
       </body>

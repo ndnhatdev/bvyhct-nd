@@ -93,3 +93,11 @@ Creating turbopack project { dir: 'D:\\projects\\internal\\bvyhct-nd\\apps\\web'
  GET /manifest.webmanifest 200 in 159ms (next.js: 28ms, application-code: 130ms)
  GET / 200 in 3.8s (next.js: 6ms, application-code: 3.8s)
  GET / 200 in 3.7s (next.js: 106ms, application-code: 3.6s)
+✓ Compiled in 41ms
+✓ Compiled in 34ms
+ GET /manifest.webmanifest 200 in 29ms (next.js: 4ms, application-code: 25ms)
+ GET / 200 in 993ms (next.js: 11ms, application-code: 982ms)
+ GET /manifest.webmanifest 200 in 62ms (next.js: 11ms, application-code: 51ms)
+ GET /manifest.webmanifest 200 in 75ms (next.js: 10ms, application-code: 65ms)
+ GET / 200 in 2.9s (next.js: 3ms, application-code: 2.9s)
+ GET / 200 in 2.8s (next.js: 64ms, application-code: 2.8s)

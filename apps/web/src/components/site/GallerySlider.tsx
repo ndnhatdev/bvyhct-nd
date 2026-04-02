@@ -33,6 +33,7 @@ export function GallerySlider({ items }: GallerySliderProps) {
   return (
     <div
       className="gallery-slider"
+      data-cursor="Kéo"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
     >
@@ -45,7 +46,12 @@ export function GallerySlider({ items }: GallerySliderProps) {
         }}
       >
         {allItems.map((item, index) => (
-          <a href={item.route} key={`${item.route}-${index}`} className="gallery-slider__card">
+          <a
+            href={item.route}
+            key={`${item.route}-${index}`}
+            className="gallery-slider__card"
+            data-cursor="Xem"
+          >
             <div className="gallery-slider__media" style={{ inset: 0, position: 'absolute' }}>
               {item.featuredMedia ? (
                 <Image
