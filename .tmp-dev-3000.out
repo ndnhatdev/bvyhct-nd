@@ -1,0 +1,14 @@
+▲ Next.js 16.2.1 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://100.88.130.56:3000
+✓ Ready in 530ms
+Creating turbopack project { dir: 'D:\\projects\\internal\\bvyhct-nd\\apps\\web', testMode: true }
+
+ GET / 200 in 1520ms (next.js: 165ms, application-code: 1355ms)
+ GET /manifest.webmanifest 200 in 89ms (next.js: 62ms, application-code: 28ms)
+ GET / 200 in 402ms (next.js: 4ms, application-code: 398ms)
+ GET / 200 in 804ms (next.js: 5ms, application-code: 799ms)
+ GET /manifest.webmanifest 200 in 139ms (next.js: 14ms, application-code: 125ms)
+ GET /manifest.webmanifest 200 in 155ms (next.js: 49ms, application-code: 106ms)
+ GET / 200 in 2.8s (next.js: 37ms, application-code: 2.8s)
+ GET / 200 in 2.8s (next.js: 66ms, application-code: 2.8s)

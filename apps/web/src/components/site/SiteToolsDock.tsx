@@ -19,8 +19,8 @@ const THEME_PRESETS: Record<
 > = {
   heritage: {
     label: 'Cổ truyền mặc định',
-    primary: '#123c36',
-    accent: '#b7793e',
+    primary: '#3e9e15',
+    accent: '#cceb2d',
     surface: '#f7f1e8',
     border: '#dccfbe',
     text: '#1b1b1b',
@@ -59,8 +59,8 @@ const THEME_PRESETS: Record<
   },
   custom: {
     label: 'Tùy chỉnh',
-    primary: '#123c36',
-    accent: '#b7793e',
+    primary: '#3e9e15',
+    accent: '#cceb2d',
     surface: '#f7f1e8',
     border: '#dccfbe',
     text: '#1b1b1b',
@@ -138,8 +138,8 @@ const FONT_PRESETS: Record<
 const DEFAULT_PREFERENCES = {
   themePreset: 'heritage' as ThemePresetKey,
   fontPreset: 'default' as FontPresetKey,
-  primaryColor: '#123c36',
-  accentColor: '#b7793e',
+  primaryColor: '#3e9e15',
+  accentColor: '#cceb2d',
   surfaceColor: '#ffffff',
   surfaceMutedColor: '#f7f1e8',
   borderColor: '#dccfbe',
@@ -225,9 +225,7 @@ function getRelativeLuminance(value: string) {
 
   const convert = (channel: number) => {
     const normalized = channel / 255;
-    return normalized <= 0.03928
-      ? normalized / 12.92
-      : ((normalized + 0.055) / 1.055) ** 2.4;
+    return normalized <= 0.03928 ? normalized / 12.92 : ((normalized + 0.055) / 1.055) ** 2.4;
   };
 
   return 0.2126 * convert(rgb.r) + 0.7152 * convert(rgb.g) + 0.0722 * convert(rgb.b);
@@ -291,9 +289,11 @@ function loadPreferencesFromStorage(): Preferences {
         if (isSafePreferenceSet(parsed)) {
           return {
             ...parsed,
-            primaryColor: normalizeHexColor(parsed.primaryColor) ?? DEFAULT_PREFERENCES.primaryColor,
+            primaryColor:
+              normalizeHexColor(parsed.primaryColor) ?? DEFAULT_PREFERENCES.primaryColor,
             accentColor: normalizeHexColor(parsed.accentColor) ?? DEFAULT_PREFERENCES.accentColor,
-            surfaceColor: normalizeHexColor(parsed.surfaceColor) ?? DEFAULT_PREFERENCES.surfaceColor,
+            surfaceColor:
+              normalizeHexColor(parsed.surfaceColor) ?? DEFAULT_PREFERENCES.surfaceColor,
             surfaceMutedColor:
               normalizeHexColor(parsed.surfaceMutedColor) ?? DEFAULT_PREFERENCES.surfaceMutedColor,
             borderColor: normalizeHexColor(parsed.borderColor) ?? DEFAULT_PREFERENCES.borderColor,
@@ -354,7 +354,10 @@ export function SiteToolsDock() {
 
     document.documentElement.dataset.themePreset = preferences.themePreset;
     document.documentElement.dataset.fontPreset = preferences.fontPreset;
-    document.documentElement.style.setProperty('--color-primary', normalizedPreferences.primaryColor);
+    document.documentElement.style.setProperty(
+      '--color-primary',
+      normalizedPreferences.primaryColor,
+    );
     document.documentElement.style.setProperty(
       '--color-accent-copper',
       normalizedPreferences.accentColor,
@@ -363,7 +366,10 @@ export function SiteToolsDock() {
       '--color-accent-warm',
       normalizedPreferences.accentColor,
     );
-    document.documentElement.style.setProperty('--color-surface', normalizedPreferences.surfaceColor);
+    document.documentElement.style.setProperty(
+      '--color-surface',
+      normalizedPreferences.surfaceColor,
+    );
     document.documentElement.style.setProperty(
       '--color-surface-muted',
       normalizedPreferences.surfaceMutedColor,
@@ -518,7 +524,7 @@ export function SiteToolsDock() {
                     type="text"
                     value={preferences.primaryColor}
                     onChange={(e) => handlePrimaryColorChange(e.target.value)}
-                    placeholder="#123c36"
+                    placeholder="#3e9e15"
                     className="site-tools-panel__hex-input"
                   />
                 </div>
@@ -536,7 +542,7 @@ export function SiteToolsDock() {
                     type="text"
                     value={preferences.accentColor}
                     onChange={(e) => handleAccentColorChange(e.target.value)}
-                    placeholder="#b7793e"
+                    placeholder="#cceb2d"
                     className="site-tools-panel__hex-input"
                   />
                 </div>

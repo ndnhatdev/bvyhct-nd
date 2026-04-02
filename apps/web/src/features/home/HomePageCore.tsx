@@ -428,10 +428,17 @@ export async function HomePageCore() {
           aria-hidden="true"
           className="home-hero__wave"
           preserveAspectRatio="none"
-          viewBox="0 0 1440 80"
+          viewBox="0 0 1440 140"
           xmlns="http://www.w3.org/2000/svg"
         >
-          <path d="M0,40 C360,80 1080,0 1440,40 L1440,82 L0,82 Z" fill="#ffffff" />
+          <path
+            className="home-hero__wave-back"
+            d="M0 72C137 101 257 34 401 52C545 70 621 111 777 84C933 57 1036 19 1179 37C1287 51 1368 81 1440 70V140H0Z"
+          />
+          <path
+            className="home-hero__wave-front"
+            d="M0 84C131 113 272 45 420 64C568 83 658 122 816 93C974 64 1063 26 1208 43C1314 56 1387 83 1440 78V140H0Z"
+          />
         </svg>
       </section>
 

@@ -43,7 +43,8 @@ export function HeroPillsSlideshow({ images }: HeroPillsSlideshowProps) {
               alt={img.title}
               className="hero-pill__img"
               fill
-              sizes="(max-width: 1024px) 100vw, 28vw"
+              priority={i < 2}
+              sizes="(max-width: 767px) 58vw, (max-width: 1180px) 34vw, 24vw"
               src={img.featuredMedia.sourceUrl}
               style={{
                 opacity: i === activeIdx % count ? 1 : 0,
@@ -62,7 +63,8 @@ export function HeroPillsSlideshow({ images }: HeroPillsSlideshowProps) {
               alt={img.title}
               className="hero-pill__img"
               fill
-              sizes="(max-width: 1024px) 100vw, 28vw"
+              priority={i < 2}
+              sizes="(max-width: 767px) 48vw, (max-width: 1180px) 30vw, 21vw"
               src={img.featuredMedia.sourceUrl}
               style={{
                 opacity: i === (activeIdx + 1) % count ? 1 : 0,
