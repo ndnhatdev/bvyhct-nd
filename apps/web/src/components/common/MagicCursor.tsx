@@ -16,15 +16,13 @@ const ALTER_SELECTOR = [
   '.faq-item summary',
   '.news-column__header a',
 ].join(', ');
-const MAGNETIC_SELECTOR = ['.button-link', '.site-nav__item > a'].join(', ');
 
-type CursorVariant = 'default' | 'alter' | 'label';
+type CursorVariant = 'default' | 'alter';
 
 export function MagicCursor() {
   const pathname = usePathname();
   const cursorRef = useRef<HTMLDivElement>(null);
   const ballRef = useRef<HTMLDivElement>(null);
-  const labelRef = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -33,17 +31,11 @@ export function MagicCursor() {
 
     const cursor = cursorRef.current;
     const ball = ballRef.current;
-    const label = labelRef.current;
 
-    if (!cursor || !ball || !label) return;
-
-    const root = document.documentElement;
-    root.dataset.magicCursor = 'true';
+    if (!cursor || !ball) return;
 
     const interactiveElements = Array.from(document.querySelectorAll<HTMLElement>(INTERACTIVE_SELECTOR));
     const alterElements = new Set(document.querySelectorAll<HTMLElement>(ALTER_SELECTOR));
-    const labelElements = new Set(document.querySelectorAll<HTMLElement>('[data-cursor]'));
-    const magneticElements = new Set(document.querySelectorAll<HTMLElement>(MAGNETIC_SELECTOR));
 
     let gsapModule:
       | {
@@ -54,67 +46,42 @@ export function MagicCursor() {
       | undefined;
 
     const mouse = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
-    let activeVariant: CursorVariant = 'default';
-
     const cleanupFns: Array<() => void> = [];
 
-    const setBallState = (variant: CursorVariant, text = '') => {
+    const setBallState = (variant: CursorVariant) => {
       if (!gsapModule) return;
-      activeVariant = variant;
 
       const baseProps = {
-        duration: 0.28,
+        duration: 0.22,
         ease: 'power2.out',
       };
 
       if (variant === 'alter') {
         gsapModule.to(ball, {
           ...baseProps,
-          width: 56,
-          height: 56,
-          scale: 1,
-          opacity: 1,
-          borderWidth: 1.5,
-          backgroundColor: 'rgba(204, 235, 45, 0.18)',
-          borderColor: 'rgba(15, 67, 61, 0.45)',
-          color: '#0f433d',
-          yPercent: -50,
-        });
-        gsapModule.to(label, { duration: 0.18, autoAlpha: 0, scale: 0.72, ease: 'power2.out' });
-        return;
-      }
-
-      if (variant === 'label') {
-        label.textContent = text;
-        gsapModule.to(ball, {
-          ...baseProps,
-          width: 88,
-          height: 88,
+          width: 42,
+          height: 42,
           scale: 1,
           opacity: 1,
           borderWidth: 2,
-          backgroundColor: '#cceb2d',
-          borderColor: '#0f433d',
-          color: '#0f433d',
-          yPercent: -58,
+          backgroundColor: 'rgba(204, 235, 45, 0.12)',
+          borderColor: 'rgba(15, 67, 61, 0.72)',
+          yPercent: -50,
         });
-        gsapModule.to(label, { duration: 0.2, autoAlpha: 1, scale: 1, ease: 'power2.out' });
         return;
       }
 
       gsapModule.to(ball, {
         ...baseProps,
-        width: 18,
-        height: 18,
+        width: 24,
+        height: 24,
         scale: 1,
         opacity: 1,
         borderWidth: 2,
-        backgroundColor: '#cceb2d',
-        borderColor: '#0f433d',
-        color: '#0f433d',
+        backgroundColor: 'rgba(204, 235, 45, 0.16)',
+        borderColor: 'rgba(15, 67, 61, 0.82)',
         yPercent: -50,
       });
-      gsapModule.to(label, { duration: 0.18, autoAlpha: 0, scale: 0.72, ease: 'power2.out' });
     };
 
     const addListener = <K extends keyof HTMLElementEventMap>(
@@ -137,16 +104,15 @@ export function MagicCursor() {
         yPercent: -50,
         x: mouse.x,
         y: mouse.y,
-        width: 18,
-        height: 18,
+        width: 24,
+        height: 24,
         borderWidth: 2,
         scale: 1,
         opacity: 1,
       });
-      gsap.set(label, { autoAlpha: 0, scale: 0.72 });
 
-      const moveX = gsap.quickTo(ball, 'x', { duration: 0.16, ease: 'power3.out' });
-      const moveY = gsap.quickTo(ball, 'y', { duration: 0.16, ease: 'power3.out' });
+      const moveX = gsap.quickTo(ball, 'x', { duration: 0.14, ease: 'power3.out' });
+      const moveY = gsap.quickTo(ball, 'y', { duration: 0.14, ease: 'power3.out' });
 
       const handleMouseMove = (event: MouseEvent) => {
         mouse.x = event.clientX;
@@ -169,7 +135,7 @@ export function MagicCursor() {
       addListener(document, 'mouseenter', handleDocumentEnter);
 
       interactiveElements.forEach((element) => {
-        if (alterElements.has(element) || labelElements.has(element)) return;
+        if (alterElements.has(element)) return;
 
         const onEnter = () => setBallState('alter');
         const onLeave = () => setBallState('default');
@@ -186,71 +152,17 @@ export function MagicCursor() {
         addListener(element, 'mouseleave', onLeave);
       });
 
-      labelElements.forEach((element) => {
-        const onEnter = () => setBallState('label', element.dataset.cursor ?? 'Xem');
-        const onLeave = () => setBallState('default');
-        addListener(element, 'mouseenter', onEnter);
-        addListener(element, 'mouseleave', onLeave);
-      });
-
-      magneticElements.forEach((element) => {
-        const onMouseMove = (event: MouseEvent) => {
-          const rect = element.getBoundingClientRect();
-          const offsetX = event.clientX - rect.left - rect.width / 2;
-          const offsetY = event.clientY - rect.top - rect.height / 2;
-
-          gsap.to(element, {
-            duration: 0.28,
-            x: offsetX * 0.18,
-            y: offsetY * 0.18,
-            ease: 'power3.out',
-          });
-
-          if (activeVariant !== 'label') {
-            gsap.to(ball, {
-              duration: 0.28,
-              scale: 1.22,
-              ease: 'power2.out',
-            });
-          }
-        };
-
-        const onMouseLeave = () => {
-          gsap.to(element, {
-            duration: 0.28,
-            x: 0,
-            y: 0,
-            clearProps: 'transform',
-            ease: 'power3.out',
-          });
-
-          if (activeVariant !== 'label') {
-            gsap.to(ball, {
-              duration: 0.28,
-              scale: 1,
-              ease: 'power2.out',
-            });
-          }
-        };
-
-        addListener(element, 'mousemove', onMouseMove);
-        addListener(element, 'mouseleave', onMouseLeave);
-      });
-
       setBallState('default');
     })();
 
     return () => {
-      delete root.dataset.magicCursor;
       cleanupFns.forEach((cleanup) => cleanup());
     };
   }, [pathname]);
 
   return (
     <div ref={cursorRef} id="magic-cursor" aria-hidden="true">
-      <div ref={ballRef} id="ball">
-        <span ref={labelRef} id="ball-label" />
-      </div>
+      <div ref={ballRef} id="ball" />
     </div>
   );
 }

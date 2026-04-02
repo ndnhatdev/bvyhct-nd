@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
 
-import { MagicCursor } from '@/components/common/MagicCursor';
 import { ScrollAnimations } from '@/components/common/ScrollAnimations';
 import { SiteFooter } from '@/components/site/SiteFooter';
 import { SiteHeader } from '@/components/site/SiteHeader';
@@ -13,7 +12,6 @@ type SiteLayoutProps = {
 export default function SiteLayout({ children }: SiteLayoutProps) {
   return (
     <div className="page-shell">
-      <MagicCursor />
       <ScrollAnimations />
       <SiteHeader />
       <main>{children}</main>
