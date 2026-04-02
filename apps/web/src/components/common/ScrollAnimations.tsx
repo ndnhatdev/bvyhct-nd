@@ -25,6 +25,13 @@ function revealHiddenContent() {
 
 export function ScrollAnimations() {
   useEffect(() => {
+    const safeMode = true;
+
+    if (safeMode) {
+      revealHiddenContent();
+      return;
+    }
+
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       revealHiddenContent();
       return;
