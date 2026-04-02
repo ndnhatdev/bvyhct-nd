@@ -1,0 +1,24 @@
+{
+  "name": "bvyhct-nd",
+  "private": true,
+  "packageManager": "npm@11.3.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @bvyhct-nd/web",
+    "build": "npm run build -w @bvyhct-nd/web",
+    "start:prod": "npm run start -w @bvyhct-nd/web -- --hostname 0.0.0.0 --port 3000",
+    "lint": "npm run lint -w @bvyhct-nd/web",
+    "typecheck": "npm run typecheck -w @bvyhct-nd/web",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "generate:derived": "python scripts/content/generate-derived-data.py",
+    "check:data-boundary": "python scripts/content/check-app-data-boundary.py",
+    "backup:launch": "python scripts/release/create-launch-backup.py",
+    "verify:launch": "npm run lint && npm run typecheck && npm run build && python scripts/content/check-app-data-boundary.py"
+  },
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}

@@ -1,0 +1,292 @@
+@import './tokens.css';
+@import './medipro-reference.css';
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  cursor: auto;
+}
+
+@media (max-width: 1024px) {
+  html {
+    cursor: auto;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-surface-muted);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  line-height: 1.5;
+}
+
+/* ===== Magic Cursor Styles ===== */
+#magic-cursor {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  z-index: 1000000;
+}
+
+#ball {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-accent-copper);
+  pointer-events: none;
+  border: none;
+  opacity: 0.95;
+  box-shadow: 0 0 0 1px rgba(247, 241, 232, 0.35);
+  will-change: transform, opacity;
+}
+
+@media (max-width: 1024px) {
+  #magic-cursor {
+    display: none;
+  }
+}
+
+/* ===== NEW: Service card with real image + hover overlay (Medipro style) ===== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.service-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  aspect-ratio: 3 / 4;
+  text-decoration: none;
+  color: inherit;
+}
+
+.service-card__media {
+  position: absolute;
+  inset: 0;
+}
+
+.service-card__image {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-card__image,
+.service-card:focus-visible .service-card__image {
+  transform: scale(1.1);
+}
+
+.service-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(18, 60, 54, 0) 0%,
+    rgba(18, 60, 54, 0.7) 50%,
+    rgba(18, 60, 54, 0.95) 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-card:hover .service-card__overlay,
+.service-card:focus-visible .service-card__overlay {
+  opacity: 1;
+}
+
+.service-card__content {
+  transform: translateY(1rem);
+  transition: transform 0.4s ease;
+}
+
+.service-card:hover .service-card__content,
+.service-card:focus-visible .service-card__content {
+  transform: translateY(0);
+}
+
+.service-card__title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-surface);
+  margin: 0 0 0.5rem 0;
+}
+
+.service-card__description {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0 1rem 0;
+  line-height: 1.5;
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-accent-copper);
+  text-decoration: none;
+}
+
+.service-card__link:hover {
+  color: var(--color-surface);
+}
+
+/* ===== CTA Band — Redesigned to match Process section ===== */
+.cta-band {
+  position: relative;
+  display: grid;
+  align-items: center;
+  background: linear-gradient(135deg, var(--color-primary) 0%, #1f544b 65%, #295f56);
+  color: var(--color-surface);
+  min-height: clamp(22rem, 46svh, 30rem);
+  padding: 4rem 0;
+  overflow: hidden;
+}
+
+.cta-band::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 60vw;
+  height: 60vw;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-band::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -5%;
+  width: 40vw;
+  height: 40vw;
+  border: 2px solid rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cta-band__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 3rem;
+}
+
+@media (max-width: 1024px) {
+  .cta-band__inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+.cta-band__content {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 42rem;
+}
+
+.cta-band__icon-shell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.5rem;
+  height: 4.5rem;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  color: var(--color-surface);
+}
+
+.cta-band__icon-shell svg {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.cta-band__content h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.1;
+}
+
+.cta-band__content p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.cta-band__actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .cta-band__actions {
+    justify-content: center;
+  }
+}
+
+/* Contact Form Button */
+.home-section--contact .contact-form button[type='submit'] {
+  background: var(--color-primary);
+  color: var(--color-surface);
+  border: none;
+  border-radius: 999px;
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 16px rgba(18, 60, 54, 0.24);
+  width: fit-content;
+}
+
+.home-section--contact .contact-form button[type='submit']:hover {
+  background: var(--color-accent-copper);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(183, 121, 62, 0.32);
+}
+
+.home-section--contact .contact-form button[type='submit']:active {
+  transform: translateY(0);
+}
+
+.home-section--contact .contact-form button[type='submit']:disabled {
+  background: var(--color-border-muted);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}

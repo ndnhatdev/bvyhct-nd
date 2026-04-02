@@ -29,7 +29,11 @@ Các tài liệu `01` đến `09` trong `docs/` là nguồn quyết định chí
 
 `docs/10-checklist-hoan-thanh-du-an.md` tiếp tục là checklist thực thi. Tài liệu này (`11`) là lớp chốt baseline để biến checklist `2.1` đến `2.4` thành artefact vận hành được.
 
-Trong giai đoạn build UI, tài liệu này cũng là outline homepage mở rộng chính thức để đối chiếu với `homepage.json` và `navigation.json`.
+Trong giai đoạn build UI, tài liệu này là baseline implementation để đối chiếu với `homepage.json` và `navigation.json`.
+
+Outline homepage mở rộng chính thức tiếp tục nằm ở:
+
+- `docs/11-mo-rong-outline-section-homepage.md`
 
 ## 3. Kết luận 2.1 đã khóa
 
@@ -118,22 +122,36 @@ Baseline page cần có trong lớp dữ liệu:
 
 ### 4.5 Section nào feed được ngay, section nào phải curated
 
+Sau khi đồng bộ generator với outline homepage mở rộng, contract homepage baseline hiện dùng `14` section và khóa thêm `deliveryMode` tại `homepage.json`.
+
 #### Feed được ngay từ `data/derived`
 
 - `quick-links`
-- `about`
 - `departments`
-- `news-hub`
+- `drug-safety`
 - `gallery`
+- `news-hub`
+
+#### Hybrid: dùng dữ liệu thật nhưng vẫn cần bố cục/biên tập có chủ đích
+
+- `about`
+- `milestones-awards`
 - `contact`
 
 #### Phải curated / biên tập thêm
 
 - `hero`
-- `process` / `Quy trình khám chữa bệnh`
-- `patient-guide` / FAQ
+- `treatment-methods`
+- `cta-band`
+- `process`
+- `patient-guide`
+- `faq`
 
-Lý do: các section này cần câu chữ sản phẩm, cấu trúc UX và thứ tự trình bày mới; raw crawl không đủ để đổ thẳng mà vẫn sạch.
+Lý do:
+
+- các section này cần câu chữ sản phẩm, cấu trúc UX và thứ tự trình bày mới,
+- raw crawl không đủ để đổ thẳng mà vẫn sạch,
+- phần `hybrid` dùng dữ liệu thật nhưng vẫn cần layout logic và chọn lọc nội dung có chủ đích.
 
 ### 4.6 Xác nhận chưa mở section `Bài thuốc` riêng
 

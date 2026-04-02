@@ -1,2 +1,8 @@
 .agents/
 .sisyphus*/
+node_modules
+apps/web/.next/
+backups/
+.playwright-mcp/
+*.tsbuildinfo
+*.env.local

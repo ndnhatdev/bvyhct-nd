@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-03-31T20:02:27+00:00",
+  "runtimeContentCoverage": {
+    "posts": 271,
+    "runtimeLegacyPages": 5,
+    "ignoredLegacyDemoPages": [
+      {
+        "slug": "mega-shop",
+        "title": "Mega Shop",
+        "route": "/"
+      },
+      {
+        "slug": "blog",
+        "title": "Blog",
+        "route": "/tin-tuc"
+      }
+    ]
+  },
+  "attachmentCoverage": {
+    "uploadAttachmentUrlsInContent": 285,
+    "foundInMediaManifest": 285,
+    "missingCount": 0,
+    "missingItems": []
+  },
+  "internalLinkAudit": {
+    "totalAnchors": 330,
+    "resolvedInternalLinks": 15,
+    "unmappedInternalLinks": 0,
+    "uploadLinks": 307,
+    "externalLinks": 1,
+    "ignoredDisposableLinks": 7,
+    "unsafeLinks": 0,
+    "unmappedSamples": []
+  }
+}

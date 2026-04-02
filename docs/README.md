@@ -34,6 +34,16 @@ Bộ tài liệu này chốt đầu bài cho dự án xây dựng lại website 
   Chuyển checklist `2.1` đến `2.4` thành baseline thực thi thật: khóa authority docs, IA, repo roles, schema `data/derived`, script sinh dữ liệu và visual foundation.
 - [11-mo-rong-outline-section-homepage.md](D:/projects/internal/bvyhct-nd/docs/11-mo-rong-outline-section-homepage.md)
   Phân tích khả năng bổ sung thêm section từ dữ liệu crawl hiện có, chốt section nào làm ngay được, section nào cần biên tập thêm, và outline homepage mở rộng lên `14` section.
+- [12-audit-checklist-2-1-den-2-4.md](D:/projects/internal/bvyhct-nd/docs/12-audit-checklist-2-1-den-2-4.md)
+  Audit lại trạng thái thực thi của checklist `2.1` đến `2.4`, chỉ ra mục nào đã đạt thật, mục nào tick sớm, và cần chỉnh wording gì để bám đúng hiện trạng repo.
+- [13-audit-task-2-5-scaffold-app-moi.md](D:/projects/internal/bvyhct-nd/docs/13-audit-task-2-5-scaffold-app-moi.md)
+  Audit riêng task `2.5`, xác nhận phần nào của `apps/web` đã scaffold đúng, phần nào mới là placeholder, và cần dọn gì để coi là sạch.
+- [14-audit-task-2-6-seo-layer.md](D:/projects/internal/bvyhct-nd/docs/14-audit-task-2-6-seo-layer.md)
+  Audit task `2.6`, xác nhận SEO foundation nào đã hoàn thành thật, các rủi ro staging/production còn mở, và thứ tự hardening nên làm tiếp.
+- [15-audit-task-2-7-giao-dien-cot-loi.md](D:/projects/internal/bvyhct-nd/docs/15-audit-task-2-7-giao-dien-cot-loi.md)
+  Audit task `2.7`, chốt phần nào của UI core đã đạt thật, phần nào mới là foundation/shell, và những bước còn thiếu để coi là hoàn chỉnh.
+- [16-audit-task-2-8-migrate-noi-dung.md](D:/projects/internal/bvyhct-nd/docs/16-audit-task-2-8-migrate-noi-dung.md)
+  Audit task `2.8`, xác nhận coverage migrate nội dung, chỉ ra các file đính kèm còn thiếu trong `media-manifest`, và chốt phần nào của migrate đã pass thật hay mới ở mức logic nền.
 
 ## Dữ liệu nền đã có
 

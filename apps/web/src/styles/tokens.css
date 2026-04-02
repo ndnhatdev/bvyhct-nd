@@ -1,0 +1,42 @@
+:root {
+  /* Font presets - All Sans-serif (Không chân) */
+  --font-body-default: var(--font-be-vietnam), 'Figtree', Arial, sans-serif;
+  --font-display-default: var(--font-montserrat), Arial, sans-serif;
+  --font-heading-default: var(--font-montserrat), Arial, sans-serif;
+
+  /* Alternative sans-serif combinations */
+  --font-body-modern: var(--font-inter), Arial, sans-serif;
+  --font-display-modern: var(--font-inter), Arial, sans-serif;
+  --font-body-clean: var(--font-open-sans), Arial, sans-serif;
+  --font-display-clean: var(--font-montserrat), Arial, sans-serif;
+  --font-body-minimal: var(--font-mulish), Arial, sans-serif;
+  --font-display-minimal: var(--font-mulish), Arial, sans-serif;
+
+  /* Color tokens */
+  --color-primary: #123c36;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f7f1e8;
+  --color-accent-copper: #b7793e;
+  --color-accent-warm: #c65d3a;
+  --color-lotus-muted: #d9a7a0;
+  --color-text-primary: #1b1b1b;
+  --color-text-secondary: #5b564e;
+  --color-border-muted: #dccfbe;
+  --color-border-strong: #b8a99a;
+
+  /* Active font variables (updated by settings panel) */
+  --font-body: var(--font-body-default);
+  --font-display: var(--font-display-default);
+  --font-heading: var(--font-heading-default);
+
+  /* Layout tokens */
+  --container-max-width: 1280px;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+}

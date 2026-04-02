@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/site-config.schema.json",
   "schemaVersion": 1,
-  "generatedAt": "2026-03-31T18:37:35+00:00",
+  "generatedAt": "2026-03-31T20:02:27+00:00",
   "site": {
     "name": "Bệnh viện Y học Cổ truyền Nam Định",
     "baseUrl": "https://benhvienyhoccotruyennd.com",
@@ -30,12 +30,13 @@
       "docs/09-*"
     ],
     "checklist": "docs/10-checklist-hoan-thanh-du-an.md",
-    "implementationBaseline": "docs/11-baseline-thuc-thi-2-1-den-2-4.md"
+    "implementationBaseline": "docs/11-baseline-thuc-thi-2-1-den-2-4.md",
+    "homepageOutline": "docs/11-mo-rong-outline-section-homepage.md"
   },
   "renderingPolicy": {
     "runtimeReadsRawCrawl": false,
     "runtimeReadsDerivedData": true,
-    "appScaffolded": false
+    "appScaffolded": true
   },
   "homepageRule": {
     "cardStyle": "flat-card",

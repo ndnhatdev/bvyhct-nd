@@ -1,8 +1,8 @@
 {
   "$schema": "./schemas/redirects.schema.json",
   "schemaVersion": 1,
-  "generatedAt": "2026-03-31T18:37:35+00:00",
-  "count": 283,
+  "generatedAt": "2026-03-31T20:02:27+00:00",
+  "count": 284,
   "items": [
     {
       "from": "/%f0%9f%8c%bf-benh-vien-y-hoc-co-truyen-don-tiep-doan-truong-dai-hoc-baylor-hoa-ky-%e2%9c%a8/",
@@ -167,10 +167,16 @@
       "reason": "legacy-PublicDisclosure-route-normalization"
     },
     {
+      "from": "/blog",
+      "to": "/tin-tuc",
+      "statusCode": 301,
+      "reason": "legacy-blog-route-normalization"
+    },
+    {
       "from": "/blog/",
       "to": "/tin-tuc",
       "statusCode": 301,
-      "reason": "legacy-page-route-normalization"
+      "reason": "legacy-blog-route-normalization"
     },
     {
       "from": "/cai-tao-do-be-tong-san-phia-truoc-khoa-phcn-sua-chua-lo-say-thuoc-nam-khoa-duoc-benh-vien-yhct-tinh-nam-dinh/",

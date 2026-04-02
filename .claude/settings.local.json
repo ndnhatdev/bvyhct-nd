@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:demo.awaitenthemes.com)",
+      "WebSearch",
+      "WebFetch(domain:awaikenthemes.com)",
+      "WebFetch(domain:demo.awaikenthemes.com)"
+    ]
+  }
+}

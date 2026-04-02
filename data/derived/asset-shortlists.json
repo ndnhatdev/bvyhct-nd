@@ -1,7 +1,7 @@
 {
   "$schema": "./schemas/asset-shortlists.schema.json",
   "schemaVersion": 1,
-  "generatedAt": "2026-03-31T18:37:35+00:00",
+  "generatedAt": "2026-03-31T20:02:27+00:00",
   "selectionCriteria": [
     "ưu tiên ảnh thật của bệnh viện",
     "ưu tiên ảnh có ngữ cảnh chuyên môn hoặc hoạt động thật",

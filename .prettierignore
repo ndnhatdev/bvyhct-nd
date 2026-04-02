@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+build/
+data/derived/*.json
+data/derived/_reports/*.json
+apps/web/public/media/
+apps/web/public/icons/
+apps/web/public/motifs/

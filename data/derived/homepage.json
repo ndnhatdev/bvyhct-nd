@@ -1,16 +1,17 @@
 {
   "$schema": "./schemas/homepage.schema.json",
   "schemaVersion": 1,
-  "generatedAt": "2026-03-31T18:37:35+00:00",
+  "generatedAt": "2026-03-31T20:02:27+00:00",
   "sections": [
     {
       "id": "hero",
       "title": "Bệnh viện Y học Cổ truyền Nam Định",
-      "purpose": "Giới thiệu nhanh bệnh viện, định vị chuyên môn và CTA chính",
+      "purpose": "Giới thiệu nhanh bệnh viện, định vị chuyên môn và CTA chính ở đầu trang",
+      "deliveryMode": "curated",
       "primaryActions": [
         {
-          "label": "Xem tin mới",
-          "href": "/tin-tuc"
+          "label": "Xem chuyên khoa",
+          "href": "/chuyen-khoa"
         },
         {
           "label": "Liên hệ",
@@ -29,20 +30,22 @@
       },
       "dataSources": [
         "site-config",
-        "pages:gioi-thieu"
+        "pages:loi-gioi-thieu",
+        "pages:lich-su-hinh-thanh-va-phat-trien"
       ]
     },
     {
       "id": "quick-links",
-      "title": "Truy cập nhanh",
-      "purpose": "Điều hướng đến nhóm nội dung quan trọng nhất",
+      "title": "Tiện ích nhanh",
+      "purpose": "Điều hướng đến nhóm nội dung và lối vào quan trọng nhất cho người dùng",
+      "deliveryMode": "feed",
       "dataSources": [
         "navigation"
       ],
       "targets": [
         "/chuyen-khoa",
+        "/tin-tuc",
         "/thong-tin-thuoc",
-        "/dau-thau-mua-sam",
         "/cong-khai",
         "/thu-vien-anh",
         "/lien-he"
@@ -50,12 +53,12 @@
     },
     {
       "id": "about",
-      "title": "Giới thiệu bệnh viện",
-      "purpose": "Lịch sử, vai trò, thế mạnh và bản sắc y học cổ truyền",
+      "title": "Giới thiệu ngắn + lịch sử",
+      "purpose": "Kể câu chuyện bệnh viện, vai trò, lịch sử hình thành và bản sắc Y học cổ truyền",
+      "deliveryMode": "hybrid",
       "dataSources": [
         "pages:loi-gioi-thieu",
-        "pages:lich-su-hinh-thanh-va-phat-trien",
-        "pages:nhung-phan-thuong-cao-quy"
+        "pages:lich-su-hinh-thanh-va-phat-trien"
       ],
       "visual": {
         "motifs": [
@@ -68,17 +71,86 @@
       }
     },
     {
+      "id": "milestones-awards",
+      "title": "Mốc son - phần thưởng cao quý",
+      "purpose": "Tạo lớp tin cậy thương hiệu bằng timeline ngắn, cột mốc phát triển và phần thưởng tiêu biểu",
+      "deliveryMode": "hybrid",
+      "dataSources": [
+        "pages:nhung-phan-thuong-cao-quy",
+        "pages:lich-su-hinh-thanh-va-phat-trien",
+        "posts:ActivityPost"
+      ],
+      "visual": {
+        "motifs": [
+          "trong-dong-ring-thin",
+          "trong-dong-quarter"
+        ],
+        "imageSlots": [
+          "milestones-highlight"
+        ]
+      }
+    },
+    {
+      "id": "treatment-methods",
+      "title": "Phương pháp điều trị YHCT nổi bật",
+      "purpose": "Giới thiệu các phương pháp điều trị chủ lực như châm cứu, bấm huyệt, phục hồi chức năng và điều trị kết hợp",
+      "deliveryMode": "curated",
+      "dataSources": [
+        "manual-copy-required",
+        "pages:loi-gioi-thieu",
+        "posts:ActivityPost",
+        "asset-shortlists"
+      ],
+      "visual": {
+        "motifs": [
+          "lotus-line-art",
+          "herb-line-pattern"
+        ],
+        "imageSlots": [
+          "treatment-methods-grid"
+        ]
+      }
+    },
+    {
       "id": "departments",
       "title": "Chuyên khoa & Phòng ban",
-      "purpose": "Liệt kê landing page thật cho phòng ban và khoa",
+      "purpose": "Liệt kê landing page thật cho phòng ban, khoa lâm sàng và đơn vị chuyên môn",
+      "deliveryMode": "feed",
       "dataSources": [
         "pages:planned-departments"
       ]
     },
     {
+      "id": "cta-band",
+      "title": "Đăng ký khám / liên hệ nhanh",
+      "purpose": "Tạo nhịp CTA mạnh giữa trang để dẫn người dùng sang liên hệ hoặc lối vào phù hợp",
+      "deliveryMode": "curated",
+      "dataSources": [
+        "manual-copy-required",
+        "site-config"
+      ],
+      "primaryActions": [
+        {
+          "label": "Liên hệ ngay",
+          "href": "/lien-he"
+        },
+        {
+          "label": "Xem chuyên khoa",
+          "href": "/chuyen-khoa"
+        }
+      ],
+      "visual": {
+        "motifs": [
+          "trong-dong-quarter",
+          "serpentine-medical-seal"
+        ]
+      }
+    },
+    {
       "id": "process",
       "title": "Quy trình khám chữa bệnh",
-      "purpose": "Giải thích hành trình người bệnh bằng icon/process blocks",
+      "purpose": "Giải thích hành trình người bệnh bằng step block rõ ràng và dễ hiểu",
+      "deliveryMode": "curated",
       "dataSources": [
         "manual-copy-required"
       ],
@@ -90,31 +162,73 @@
       }
     },
     {
-      "id": "news-hub",
-      "title": "Tin mới / Thông báo / Công khai / Thông tin thuốc",
-      "purpose": "Hiển thị block tin thật theo đúng content type mới",
+      "id": "patient-guide",
+      "title": "Hướng dẫn người bệnh / danh mục giá",
+      "purpose": "Đưa người bệnh đến các thông tin thiết yếu như hướng dẫn khám, danh mục giá và chỉ dẫn sử dụng dịch vụ",
+      "deliveryMode": "curated",
       "dataSources": [
-        "posts"
+        "manual-copy-required",
+        "posts:Notice",
+        "posts:Post"
+      ],
+      "visual": {
+        "motifs": [
+          "lotus-soft-watermark",
+          "herb-line-pattern"
+        ]
+      },
+      "targets": [
+        "/lien-he",
+        "/chuyen-khoa",
+        "/tin-tuc",
+        "/thong-tin-thuoc"
+      ]
+    },
+    {
+      "id": "drug-safety",
+      "title": "Thông tin thuốc / cảnh báo thuốc",
+      "purpose": "Hiển thị các bài cảnh báo thuốc, thu hồi thuốc và bản tin thông tin thuốc mới nhất",
+      "deliveryMode": "feed",
+      "dataSources": [
+        "posts:DrugSafetyPost"
       ],
       "feeds": [
-        "Post",
-        "Notice",
-        "PublicDisclosure",
         "DrugSafetyPost"
       ]
     },
     {
       "id": "gallery",
       "title": "Thư viện ảnh hoạt động",
-      "purpose": "Hiển thị hình ảnh thật của bệnh viện",
+      "purpose": "Hiển thị hình ảnh thật của bệnh viện và hoạt động nổi bật dưới dạng preview gallery",
+      "deliveryMode": "feed",
       "dataSources": [
-        "posts:Gallery"
+        "posts:Gallery",
+        "media-manifest"
+      ],
+      "feeds": [
+        "Gallery"
       ]
     },
     {
-      "id": "patient-guide",
-      "title": "Hướng dẫn người bệnh",
-      "purpose": "FAQ hoặc hướng dẫn khám chữa bệnh",
+      "id": "news-hub",
+      "title": "Tin tức & thông báo nổi bật",
+      "purpose": "Hiển thị block tin chính theo đúng nhóm nội dung mới để giữ nhịp cập nhật cho homepage",
+      "deliveryMode": "feed",
+      "dataSources": [
+        "posts"
+      ],
+      "feeds": [
+        "Post",
+        "Notice",
+        "ProcurementNotice",
+        "PublicDisclosure"
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Giải đáp nhanh",
+      "purpose": "Trả lời các câu hỏi phổ biến của người bệnh bằng FAQ ngắn, rõ và dễ thao tác",
+      "deliveryMode": "curated",
       "dataSources": [
         "manual-copy-required"
       ],
@@ -127,8 +241,9 @@
     },
     {
       "id": "contact",
-      "title": "Liên hệ",
-      "purpose": "Thông tin liên hệ, bản đồ và hỗ trợ người bệnh",
+      "title": "Liên hệ - bản đồ - hỗ trợ",
+      "purpose": "Hiển thị thông tin liên hệ, bản đồ, giờ làm việc và điểm hỗ trợ cuối trang",
+      "deliveryMode": "hybrid",
       "dataSources": [
         "pages:lien-he",
         "site-config"

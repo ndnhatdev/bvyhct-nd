@@ -13,6 +13,7 @@
 - `site-config.json`
 - `navigation.json`
 - `homepage.json`
+  contract homepage hiện tại gồm `14` section và có `deliveryMode` để phân biệt `feed`, `curated`, `hybrid`
 - `pages.json`
 - `posts.json`
 - `categories.json`

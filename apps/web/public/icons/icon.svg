@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Bệnh viện Y học Cổ truyền Nam Định</title>
+  <desc id="desc">Biểu tượng cách điệu lá thuốc và vòng tròn y học cổ truyền.</desc>
+  <rect width="256" height="256" fill="#123C36" />
+  <circle cx="128" cy="128" r="88" fill="none" stroke="#F7F1E8" stroke-width="10" />
+  <path d="M128 58c28 18 42 42 42 72 0 34-19 61-42 79-23-18-42-45-42-79 0-30 14-54 42-72Z" fill="#B7793E" />
+  <path d="M128 76c14 13 24 31 24 53 0 23-9 42-24 56-15-14-24-33-24-56 0-22 10-40 24-53Z" fill="#F7F1E8" opacity="0.9" />
+</svg>

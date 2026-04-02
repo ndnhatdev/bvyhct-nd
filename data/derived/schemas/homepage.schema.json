@@ -11,11 +11,15 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "title", "purpose"],
+        "required": ["id", "title", "purpose", "deliveryMode"],
         "properties": {
           "id": { "type": "string" },
           "title": { "type": "string" },
           "purpose": { "type": "string" },
+          "deliveryMode": {
+            "type": "string",
+            "enum": ["feed", "curated", "hybrid"]
+          },
           "primaryActions": { "type": "array" },
           "visual": { "type": "object" },
           "dataSources": { "type": "array" },

@@ -1,0 +1,10 @@
+:root {
+  --medipro-reference-pill-radius: 999px;
+  --medipro-reference-container: 1300px;
+  --medipro-reference-card-style: flat-card;
+}
+
+/*
+  File này chỉ giữ lại vài token tham chiếu từ Medipro để nhắc lại grammar nền.
+  Không dùng file này như theme production hoàn chỉnh.
+*/
